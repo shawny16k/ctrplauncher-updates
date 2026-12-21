@@ -1,0 +1,58 @@
+1-Up Cup
+? Block Cup
+Bubble Cup
+Itembox Cup
+Barrel Cup
+Boomerang Cup|cups/tracks/Placeholder.szs:2097668|cups/music/Placeholder_N.bcstm:11473152|cups/music/Placeholder_F.bcstm:6217024
+Starbits Cup
+Golden Dash Cup
+Ice Flower Cup
+Red Shell Cup
+Life Mushroom Cup
+Spiny Cup
+Mini Cup
+Pipe Cup
+Snowball Cup
+Candy Cup
+Clam Cup
+Flag Cup
+Fruit Cup
+Key Cup
+Diamond Cup
+Fort Cup
+Heart Cup
+Lantern Cup
+Palm Tree Cup
+Raddish Cup
+Spiky Cup
+P-Switch Cup
+Podoboo Cup
+Ring Cup
+Stache Cup
+Turnip Cup
+Drill Cup
+Paintbrush Cup
+Poison Cup
+Vine Cup
+Bee Cup
+Gold Flower Cup
+Piranha Plant Cup
+Brick Cup
+Chomp Cup
+Wings Cup
+Freezie Cup
+Clock Cup
+Cap Cup
+Ribbon Cup
+Super Leaf Cup
+Medallion Cup
+Balloon Cup
+Horn Cup
+Statue Leaf Cup
+Dice Cup
+Bone Cup
+Gold Shell Cup
+Talking Flower Cup
+Red Coin Cup
+Muncher Cup
+Glove Cup

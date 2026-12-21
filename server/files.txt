@@ -1,4 +1,5 @@
 plugin/ctrp.3gx
+cups/list.txt
 cups/tracks/Placeholder.szs
 cups/music/Placeholder_N.bcstm
 cups/music/Placeholder_F.bcstm
