@@ -1,0 +1,1 @@
+# Files under sdmc:/ctrp that updates delete (no longer used).
