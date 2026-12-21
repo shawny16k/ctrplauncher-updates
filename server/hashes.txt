@@ -1,5 +1,5 @@
-# version 3
-a0735b8f95fd4400e33ca8c1abc6f21f55545ea77a6701ccea0349ef8a669ba6  plugin/ctrp.3gx
+# version 4
+53414c94e56b19423bed6626e0e5ef513a915de88888ff4a2d0fc0eacca410ba  plugin/ctrp.3gx
 726fd5e1ded7b6b0ec6319cd0c6e04d219e456ed61aa405ced1d50867ad8f983  cups/list.txt
 6dfbbaf5bf3a50d509e4348482ffb499ad184b3168623075096cad8b1c031a86  cups/tracks/Placeholder.szs
 f4c7a290d60ee6297f77e9697c54f79fcfc5b4d95dfe138e31a9e748e9de0ab5  cups/music/Placeholder_N.bcstm
