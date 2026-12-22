@@ -1,5 +1,5 @@
 plugin/ctrp.3gx
 cups/list.txt
-cups/tracks/Placeholder.szs
-cups/music/Placeholder_N.bcstm
-cups/music/Placeholder_F.bcstm
+cups/tracks/Ctrp_MarianneDesert.szs
+cups/music/Ctrp_MarianneDesert_N.bcstm
+cups/music/Ctrp_MarianneDesert_F.bcstm

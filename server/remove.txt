@@ -1,1 +1,4 @@
 # Files under sdmc:/ctrp that updates delete (no longer used).
+cups/tracks/Placeholder.szs
+cups/music/Placeholder_N.bcstm
+cups/music/Placeholder_F.bcstm

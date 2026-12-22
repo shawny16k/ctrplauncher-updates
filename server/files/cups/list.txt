@@ -3,7 +3,7 @@
 Bubble Cup
 Itembox Cup
 Barrel Cup
-Boomerang Cup|cups/tracks/Placeholder.szs:2097668|cups/music/Placeholder_N.bcstm:11473152|cups/music/Placeholder_F.bcstm:6217024
+Boomerang Cup
 Starbits Cup
 Golden Dash Cup
 Ice Flower Cup
@@ -35,7 +35,7 @@ Paintbrush Cup
 Poison Cup
 Vine Cup
 Bee Cup
-Gold Flower Cup
+Gold Flower Cup|cups/tracks/Ctrp_MarianneDesert.szs:2097668|cups/music/Ctrp_MarianneDesert_N.bcstm:11473152|cups/music/Ctrp_MarianneDesert_F.bcstm:6217024
 Piranha Plant Cup
 Brick Cup
 Chomp Cup

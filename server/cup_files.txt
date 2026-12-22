@@ -1,2 +1,2 @@
-# Each cup with files of its own: "<cup name>|<file>|<file>..." (paths as in files.txt).
-Boomerang Cup|cups/tracks/Placeholder.szs|cups/music/Placeholder_N.bcstm|cups/music/Placeholder_F.bcstm
+# Made by tools/make_cup_files.py. Each cup with files of its own: "<cup name>|<file>|<file>..."
+Gold Flower Cup|cups/tracks/Ctrp_MarianneDesert.szs|cups/music/Ctrp_MarianneDesert_N.bcstm|cups/music/Ctrp_MarianneDesert_F.bcstm
