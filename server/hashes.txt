@@ -1,5 +1,5 @@
-# version 8
-b912c1e5465efe88369d9bd1ad82c0233071d4d7959f3878ebf92fda919fda91  plugin/ctrp.3gx
+# version 9
+8cbd953ef37268c63939dca62d4827bd4988a5a130b5d0d9bc7533401fb79c9a  plugin/ctrp.3gx
 5ff1ed78f262e91237871ee1640b3e516eb34b05f421c675ce8f02974be547b6  cups/list.txt
 6dfbbaf5bf3a50d509e4348482ffb499ad184b3168623075096cad8b1c031a86  cups/tracks/Ctrp_MarianneDesert.szs
 f4c7a290d60ee6297f77e9697c54f79fcfc5b4d95dfe138e31a9e748e9de0ab5  cups/music/Ctrp_MarianneDesert_N.bcstm
