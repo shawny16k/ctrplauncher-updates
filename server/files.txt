@@ -1,7 +1,5 @@
 plugin/ctrp.3gx
 cups/list.txt
-cups/music/Ctrp_MarianneDesert_F.bcstm
-cups/music/Ctrp_MarianneDesert_N.bcstm
 cups/tracks/Ctrp_3LayerCircuit.szs
 cups/tracks/Ctrp_ASDFCity.szs
 cups/tracks/Ctrp_ASDFCourse.szs
@@ -9,6 +7,7 @@ cups/tracks/Ctrp_AcidTerrene.szs
 cups/tracks/Ctrp_AnonymousMansion.szs
 cups/tracks/Ctrp_Arctic.szs
 cups/tracks/Ctrp_AstronomicalRoad.szs
+cups/tracks/Ctrp_BigHole.szs
 cups/tracks/Ctrp_BirdoCircuit.szs
 cups/tracks/Ctrp_BlooperSurfingSafari.szs
 cups/tracks/Ctrp_BlueLoop.szs
@@ -50,6 +49,7 @@ cups/tracks/Ctrp_GBABowserCastle2.szs
 cups/tracks/Ctrp_GBACheepCheepIsland.szs
 cups/tracks/Ctrp_GBACheeseLand.szs
 cups/tracks/Ctrp_GBAMarioCircuit.szs
+cups/tracks/Ctrp_GBARacingCourse1.szs
 cups/tracks/Ctrp_GBARibbonRoad.szs
 cups/tracks/Ctrp_GBASnowLand.szs
 cups/tracks/Ctrp_GBASunsetWilds.szs
@@ -76,6 +76,7 @@ cups/tracks/Ctrp_LavaLand.szs
 cups/tracks/Ctrp_LowTierGodsDomain.szs
 cups/tracks/Ctrp_MarianneDesert.szs
 cups/tracks/Ctrp_MariosIsland.szs
+cups/tracks/Ctrp_MayhemHive.szs
 cups/tracks/Ctrp_MearestHighway.szs
 cups/tracks/Ctrp_MeltingMagmaMelee.szs
 cups/tracks/Ctrp_MidnightSpeedway.szs
@@ -224,3 +225,5 @@ cups/tracks/Ctrp_WiiUThwompRuins.szs
 cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs
 cups/tracks/Ctrp_YumisOddRaceway.szs
 cups/tracks/Ctrp_YumisOddRacewayChirari.szs
+cups/music/Ctrp_MarianneDesert_F.bcstm
+cups/music/Ctrp_MarianneDesert_N.bcstm

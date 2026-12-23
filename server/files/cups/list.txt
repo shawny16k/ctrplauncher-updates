@@ -46,7 +46,7 @@ Cap Cup|cups/tracks/Ctrp_MySimsRaceway.szs:650040|cups/tracks/Ctrp_GinormousCast
 Ribbon Cup|cups/tracks/Ctrp_FrozenHillside.szs:2514944|cups/tracks/Ctrp_TomodachiIsland.szs:1190616|cups/tracks/Ctrp_WiiUThwompRuins.szs:1722696|cups/tracks/Ctrp_LavaLand.szs:1449860
 Super Leaf Cup|cups/tracks/Ctrp_BlooperSurfingSafari.szs:1537728|cups/tracks/Ctrp_HuntrixRaceway.szs:1601948|cups/tracks/Ctrp_3LayerCircuit.szs:1672820|cups/tracks/Ctrp_SugarRush.szs:1944704
 Medallion Cup|cups/tracks/Ctrp_RamRanch.szs:1535188|cups/tracks/Ctrp_RisitasElectrodrome.szs:1178168|cups/tracks/Ctrp_GBAMarioCircuit.szs:1445964|cups/tracks/Ctrp_StadiumE4.szs:1497072
-Balloon Cup|cups/tracks/Ctrp_DSTestCircle.szs:380544
+Balloon Cup|cups/tracks/Ctrp_GBARacingCourse1.szs:596739|cups/tracks/Ctrp_MayhemHive.szs:1255865|cups/tracks/Ctrp_BigHole.szs:1028393|cups/tracks/Ctrp_DSTestCircle.szs:380544
 Horn Cup|cups/tracks/Ctrp_SNESMarioCircuit1.szs:814552|cups/tracks/Ctrp_WiiUBoneDryDunes.szs:1750840|cups/tracks/Ctrp_GBACheeseLand.szs:1697716|cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs:1095928
 Statue Leaf Cup|cups/tracks/Ctrp_N64YoshiValley.szs:1129332|cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs:2086424|cups/tracks/Ctrp_TestDivide.szs:438652|cups/tracks/Ctrp_TourNinjaHideaway.szs:1960872|online
 Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs:1179484|cups/tracks/Ctrp_SRMetalCity.szs:1209964|cups/tracks/Ctrp_WiiMoonviewHighway.szs:2009552|cups/tracks/Ctrp_LowTierGodsDomain.szs:1077980
