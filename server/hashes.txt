@@ -1,5 +1,5 @@
-# version 23
-e1e7de09265ac45c4c85913811377cfdb83789e612043cacb3ac8d15cb34918e  plugin/ctrp.3gx
+# version 24
+42a41846b5f8f4ebc34712b46723f73bf60f94c46658e99f2514f5de32fbcdf5  plugin/ctrp.3gx
 9bcd5fa3ddd0205487b3bd60af603d1a636416d3cbf1f27f6cec51f998aedea5  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
