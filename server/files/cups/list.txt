@@ -46,53 +46,33 @@ Cap Cup|cups/tracks/Ctrp_MySimsRaceway.szs:650040|cups/tracks/Ctrp_GinormousCast
 Ribbon Cup|cups/tracks/Ctrp_FrozenHillside.szs:2514944|cups/tracks/Ctrp_TomodachiIsland.szs:1190616|cups/tracks/Ctrp_WiiUThwompRuins.szs:1722696|cups/tracks/Ctrp_LavaLand.szs:1449860
 Super Leaf Cup|cups/tracks/Ctrp_BlooperSurfingSafari.szs:1537728|cups/tracks/Ctrp_HuntrixRaceway.szs:1601948|cups/tracks/Ctrp_3LayerCircuit.szs:1672820|cups/tracks/Ctrp_SugarRush.szs:1944704
 Medallion Cup|cups/tracks/Ctrp_RamRanch.szs:1535188|cups/tracks/Ctrp_RisitasElectrodrome.szs:1178168|cups/tracks/Ctrp_GBAMarioCircuit.szs:1445964|cups/tracks/Ctrp_StadiumE4.szs:1497072
-Balloon Cup|cups/tracks/Ctrp_GBARacingCourse1.szs:596739|cups/tracks/Ctrp_MayhemHive.szs:1255865|cups/tracks/Ctrp_BigHole.szs:1028393|cups/tracks/Ctrp_DSBetaTestCircle.szs:380544
+Balloon Cup|cups/tracks/Ctrp_GBARacingCourse1.szs:596739|cups/tracks/Ctrp_MayhemHive.szs:1255861|cups/tracks/Ctrp_BigHole.szs:1028393|cups/tracks/Ctrp_DSBetaTestCircle.szs:380544
 Horn Cup|cups/tracks/Ctrp_SNESMarioCircuit1.szs:814552|cups/tracks/Ctrp_WiiUBoneDryDunes.szs:1750840|cups/tracks/Ctrp_GBACheeseLand.szs:1697716|cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs:1095928
 Statue Leaf Cup|cups/tracks/Ctrp_N64YoshiValley.szs:1129332|cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs:2086424|cups/tracks/Ctrp_TestDivide.szs:438652|cups/tracks/Ctrp_TourNinjaHideaway.szs:1960872
 Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs:1179484|cups/tracks/Ctrp_SRMetalCity.szs:1209964|cups/tracks/Ctrp_WiiMoonviewHighway.szs:2009552|cups/tracks/Ctrp_LowTierGodsDomain.szs:1077980
 Bone Cup|cups/tracks/Ctrp_Sw2DSDesertHills.szs:1504412|cups/tracks/Ctrp_SubspaceFactory.szs:831176|cups/tracks/Ctrp_TestWiFiTest1.szs:1020056|cups/tracks/Ctrp_GBACheepCheepIsland.szs:1742752
 Gold Shell Cup|cups/tracks/Ctrp_DSBetaDonkeyCourse.szs:1445244|cups/tracks/Ctrp_ThwompCastle.szs:747101|cups/tracks/Ctrp_TourGBASnowLand.szs:1530104|cups/tracks/Ctrp_MooMooMoonbase.szs:1433992
 Talking Flower Cup|cups/tracks/Ctrp_N64ToadsTurnpike.szs:1482604|cups/tracks/Ctrp_GBABowserCastle2.szs:1421756|cups/tracks/Ctrp_SnowHill.szs:1253144|cups/tracks/Ctrp_SweetsLand.szs:2285444
-Red Coin Cup|cups/tracks/Ctrp_Sw2FarawayOasis.szs:1751972|cups/tracks/Ctrp_DaisyShipyard.szs:1600964|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs:1660308
+Red Coin Cup|cups/tracks/Ctrp_Sw2FarawayOasis.szs:1751972|cups/tracks/Ctrp_SunsetCity.szs:754855|cups/tracks/Ctrp_DaisyShipyard.szs:1600964|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs:1660308
 Muncher Cup
-Glove Cup|cups/tracks/Ctrp_Sw2MarioCircuit.szs:1486128|cups/tracks/Ctrp_PlacidPond.szs:1702384|cups/tracks/Ctrp_SweetSweetFortress.szs:622200
-#online|cups/tracks/Ctrp_WiiUExcitebikeArena.szs:606080|cups/tracks/Ctrp_GlideHigh.szs:1458844|cups/tracks/Ctrp_IslandCircuit.szs:713904|cups/tracks/Ctrp_TestTrack.szs:727140
-#online|cups/tracks/Ctrp_BlooperSurfingSafari.szs:1537728|cups/tracks/Ctrp_HuntrixRaceway.szs:1601948|cups/tracks/Ctrp_3LayerCircuit.szs:1672820|cups/tracks/Ctrp_SugarRush.szs:1944704
-#online|cups/tracks/Ctrp_WiiMoonviewHighway.szs:2009552|cups/tracks/Ctrp_GBARibbonRoad.szs:1179484|cups/tracks/Ctrp_GBASnowLand.szs:1248088|cups/tracks/Ctrp_LavaLand.szs:1449860
-#online|cups/tracks/Ctrp_SeafrontLagoon.szs:2565300|cups/tracks/Ctrp_ThwompCastle3.szs:740896|cups/tracks/Ctrp_LatentSpace.szs:732416|cups/tracks/Ctrp_SwGBASkyGarden.szs:1441752
-#online|cups/tracks/Ctrp_SNESChocoIsland1.szs:645972|cups/tracks/Ctrp_MariosIsland.szs:1334244|cups/tracks/Ctrp_PapercraftedPlains.szs:2224568|cups/tracks/Ctrp_WiiDaisyCircuit.szs:2105272
-#online|cups/tracks/Ctrp_CrazyCanyon2.szs:1219336|cups/tracks/Ctrp_SweetCakeVolcano.szs:1515680|cups/tracks/Ctrp_ThwompCastle1.szs:978652|cups/tracks/Ctrp_MountainClimber.szs:2444204
-#online|cups/tracks/Ctrp_BlueLoop.szs:1405320
-#online|cups/tracks/Ctrp_Sw2DSDesertHills.szs:1504412|cups/tracks/Ctrp_SubspaceFactory.szs:831176|cups/tracks/Ctrp_TestWiFiTest1.szs:1020056|cups/tracks/Ctrp_GBACheepCheepIsland.szs:1742752
-#online|cups/tracks/Ctrp_GCNPeachBeach.szs:1374268|cups/tracks/Ctrp_MushroomJungle.szs:1826764|cups/tracks/Ctrp_StarryRuins.szs:1593992|cups/tracks/Ctrp_TestCircuit20.szs:438384
-#online|cups/tracks/Ctrp_MountainRaceway.szs:1055464|cups/tracks/Ctrp_SNESKoopaBeach1.szs:2153572|cups/tracks/Ctrp_MushroomValley.szs:368980|cups/tracks/Ctrp_SNESMarioCircuit1.szs:814552
-#online|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs:1660308|cups/tracks/Ctrp_Sw2FarawayOasis.szs:1751972|cups/tracks/Ctrp_DaisyShipyard.szs:1600964
-#online|cups/tracks/Ctrp_PumpkinStadium.szs:860356|cups/tracks/Ctrp_GalaxyRoad.szs:1376528|cups/tracks/Ctrp_EDP455Circuit.szs:1644872|cups/tracks/Ctrp_TourN64KalimariDesert2.szs:1738780
-#online|cups/tracks/Ctrp_SpeedwayCircuit.szs:953908|cups/tracks/Ctrp_SpaceRoad.szs:1150996|cups/tracks/Ctrp_UK7CrystalValley.szs:1620336|cups/tracks/Ctrp_FrigidPeaks.szs:969660
-#online|cups/tracks/Ctrp_N64RoyalRaceway.szs:2215600|cups/tracks/Ctrp_TutorialTrack.szs:1164892|cups/tracks/Ctrp_HazardousPitCircuit.szs:374048|cups/tracks/Ctrp_GBAMarioCircuit.szs:1445964
-#online|cups/tracks/Ctrp_VaporwayPortway.szs:378180|cups/tracks/Ctrp_SwSkyhighSundae.szs:2126336|cups/tracks/Ctrp_CaveSquare.szs:497004|cups/tracks/Ctrp_WiiRainbowRoad.szs:1333856
-#online|cups/tracks/Ctrp_MushroomIsland.szs:1396608|cups/tracks/Ctrp_MoonlightLoop.szs:533560|cups/tracks/Ctrp_SNESBowserCastle2.szs:1054976|cups/tracks/Ctrp_AcidTerrene.szs:1638524
-#online|cups/tracks/Ctrp_PixelPeak.szs:832816|cups/tracks/Ctrp_UnderpassHighway.szs:673280|cups/tracks/Ctrp_DelfinoIsle.szs:1830444|cups/tracks/Ctrp_SNESBowserCastle3.szs:1298516
-#online|cups/tracks/Ctrp_SNESKoopaBeach2.szs:801976|cups/tracks/Ctrp_ReCity.szs:727060|cups/tracks/Ctrp_MikusBirthdaySpectacular.szs:1441542|cups/tracks/Ctrp_TropicalHills.szs:1472388
-#online|cups/tracks/Ctrp_SNESVanillaLake2.szs:551244|cups/tracks/Ctrp_SolsticeTundra.szs:1561996|cups/tracks/Ctrp_ASDFCourse.szs:567096|cups/tracks/Ctrp_CanyonRun.szs:1517560
-#online|cups/tracks/Ctrp_DSFigure8Circuit.szs:2126208|cups/tracks/Ctrp_RocksideSpeedway.szs:520676|cups/tracks/Ctrp_FullCourseCourse.szs:1640796|cups/tracks/Ctrp_CherryGrove.szs:1646192
-#online|cups/tracks/Ctrp_YumisOddRaceway.szs:859728|cups/tracks/Ctrp_SNESDonutPlains1.szs:522752|cups/tracks/Ctrp_GK2BowserCastle.szs:1409884|cups/tracks/Ctrp_SNESVanillaLake1.szs:1293560
-#online|cups/tracks/Ctrp_GBASweetPeachCircuit.szs:1589408|cups/tracks/Ctrp_CollapsedRuins.szs:2573956|cups/tracks/Ctrp_WiiUMarioKartStadium.szs:1614668|cups/tracks/Ctrp_TheBigMaze.szs:1455704
-#online|cups/tracks/Ctrp_SlotCircuit.szs:1612124|cups/tracks/Ctrp_RMXGhostValley1.szs:678980|cups/tracks/Ctrp_Route8.szs:2258288|cups/tracks/Ctrp_TheSkeld.szs:672692
-#online|cups/tracks/Ctrp_N64ToadsTurnpike.szs:1482604|cups/tracks/Ctrp_GBABowserCastle2.szs:1421756|cups/tracks/Ctrp_SnowHill.szs:1253144|cups/tracks/Ctrp_WiiBowsersCastle.szs:2556608
-#online|cups/tracks/Ctrp_OmoriCircuit.szs:350244|cups/tracks/Ctrp_TosteranaTrek.szs:2539712|cups/tracks/Ctrp_ASDFCity.szs:968880|cups/tracks/Ctrp_BigHole.szs:1028393
-#online|cups/tracks/Ctrp_NeoDriftway.szs:1402012|cups/tracks/Ctrp_SketchupRace.szs:553308|cups/tracks/Ctrp_ColourCircuit.szs:1134340|cups/tracks/Ctrp_BirdoCircuit.szs:1948940
-#online|cups/tracks/Ctrp_Terrydactyland.szs:2068536|cups/tracks/Ctrp_CrazyObstacleCourse.szs:1574236|cups/tracks/Ctrp_Sw2CrownCity.szs:1330204|cups/tracks/Ctrp_GCNDryDryDesert.szs:2478460
-#online|cups/tracks/Ctrp_MearestHighway.szs:1022516|cups/tracks/Ctrp_SpookyPier.szs:1076944|cups/tracks/Ctrp_WiiUSunshineAirport.szs:1097532|cups/tracks/Ctrp_NightHarbour.szs:1424728
-#online|cups/tracks/Ctrp_OldCenturyCastle.szs:737124|cups/tracks/Ctrp_StarlitSanctuary.szs:1922608|cups/tracks/Ctrp_AnonymousMansion.szs:979160|cups/tracks/Ctrp_GK6ParatroopaCastle.szs:1566896
-#online|cups/tracks/Ctrp_GBASunsetWilds.szs:1408492|cups/tracks/Ctrp_ThwompCastle4.szs:1519736|cups/tracks/Ctrp_SNESGhostValley3.szs:1207804|cups/tracks/Ctrp_DisasterRoute.szs:1980736
-#online|cups/tracks/Ctrp_WiiMarioCircuit.szs:2362200|cups/tracks/Ctrp_RezwayII.szs:1205280|cups/tracks/Ctrp_RamRanch.szs:1535188
-#online|cups/tracks/Ctrp_MySimsRaceway.szs:650040|cups/tracks/Ctrp_GinormousCastle.szs:2114780|cups/tracks/Ctrp_N64WarioStadium.szs:1889792|cups/tracks/Ctrp_GCNRainbowRoad.szs:2124988
-#online|cups/tracks/Ctrp_WiiMooMooMeadows.szs:1643504|cups/tracks/Ctrp_TourGBALuigiCircuit.szs:1400472|cups/tracks/Ctrp_GBACheeseLand.szs:1697716|cups/tracks/Ctrp_PlacidPond.szs:1702384
-#online|cups/tracks/Ctrp_BlueLoop2.szs:2327964|cups/tracks/Ctrp_SNESGhostValley1.szs:990108|cups/tracks/Ctrp_GCNSherbetLand.szs:1159248|cups/tracks/Ctrp_UnderwaterWRLD.szs:1031728
-#online|cups/tracks/Ctrp_GBAWendysRaceway.szs:2226120|cups/tracks/Ctrp_NoshiIsland.szs:1014312|cups/tracks/Ctrp_WiiDryDryRuins.szs:1695640|cups/tracks/Ctrp_SecretSlide1.szs:502824
-#online|cups/tracks/Ctrp_ThwompCastle.szs:747101|cups/tracks/Ctrp_TourGBASnowLand.szs:1530104|cups/tracks/Ctrp_MooMooMoonbase.szs:1433992|cups/tracks/Ctrp_WiiLuigiCircuit.szs:1638520
-#online|cups/tracks/Ctrp_N64YoshiValley.szs:1129332|cups/tracks/Ctrp_TestDivide.szs:438652|cups/tracks/Ctrp_TourNinjaHideaway.szs:1960872|cups/tracks/Ctrp_MarianneDesert.szs:1802940|cups/music/Ctrp_MarianneDesert_N.bcstm:11473152|cups/music/Ctrp_MarianneDesert_F.bcstm:6217024
-#online|cups/tracks/Ctrp_ThwompCastle2.szs:1373536|cups/tracks/Ctrp_FrozenFloodedCity.szs:1953820|cups/tracks/Ctrp_MultiWorldRaceway.szs:1786019|cups/tracks/Ctrp_MountMagmeow.szs:1180032
-#online|cups/tracks/Ctrp_SNESMarioCircuit4.szs:626945|cups/tracks/Ctrp_DSDokanCourse.szs:437150|cups/tracks/Ctrp_SmellySewer.szs:966084|cups/tracks/Ctrp_WiiUThwompRuins.szs:1722696
-#online|cups/tracks/Ctrp_AstronomicalRoad.szs:701408|cups/tracks/Ctrp_NightmareTower.szs:624756|cups/tracks/Ctrp_YumisOddRacewayChirari.szs:2230604|cups/tracks/Ctrp_SunkenCityRun.szs:2301988
+Glove Cup|cups/tracks/Ctrp_Sw2MarioCircuit.szs:1486128|cups/tracks/Ctrp_PlacidPond.szs:1702384|cups/tracks/Ctrp_SweetSweetFortress.szs:622200|cups/tracks/Ctrp_RallyRoad.szs:1151961
+#online|Spiny Cup|cups/tracks/Ctrp_WiiUExcitebikeArena.szs:606080|cups/tracks/Ctrp_GlideHigh.szs:1458844|cups/tracks/Ctrp_IslandCircuit.szs:713904|cups/tracks/Ctrp_TestTrack.szs:727140
+#online|Super Leaf Cup|cups/tracks/Ctrp_BlooperSurfingSafari.szs:1537728|cups/tracks/Ctrp_HuntrixRaceway.szs:1601948|cups/tracks/Ctrp_3LayerCircuit.szs:1672820|cups/tracks/Ctrp_SugarRush.szs:1944704
+#online|Dice Cup|cups/tracks/Ctrp_WiiMoonviewHighway.szs:2009552|cups/tracks/Ctrp_GBARibbonRoad.szs:1179484|cups/tracks/Ctrp_GBASnowLand.szs:1248088|cups/tracks/Ctrp_LavaLand.szs:1449860
+#online|Wings Cup|cups/tracks/Ctrp_SeafrontLagoon.szs:2565300|cups/tracks/Ctrp_ThwompCastle3.szs:740896|cups/tracks/Ctrp_LatentSpace.szs:732416|cups/tracks/Ctrp_SwGBASkyGarden.szs:1441752
+#online|Spiky Cup|cups/tracks/Ctrp_SNESChocoIsland1.szs:645972|cups/tracks/Ctrp_MariosIsland.szs:1334244|cups/tracks/Ctrp_PapercraftedPlains.szs:2224568|cups/tracks/Ctrp_WiiDaisyCircuit.szs:2105272
+#online|Red Shell Cup|cups/tracks/Ctrp_CrazyCanyon2.szs:1219336|cups/tracks/Ctrp_SweetCakeVolcano.szs:1515680|cups/tracks/Ctrp_ThwompCastle1.szs:978652|cups/tracks/Ctrp_MountainClimber.szs:2444204
+#online|Muncher Cup|cups/tracks/Ctrp_BlueLoop.szs:1405320
+#online|Bone Cup|cups/tracks/Ctrp_Sw2DSDesertHills.szs:1504412|cups/tracks/Ctrp_SubspaceFactory.szs:831176|cups/tracks/Ctrp_TestWiFiTest1.szs:1020056|cups/tracks/Ctrp_GBACheepCheepIsland.szs:1742752
+#online|Bubble Cup|cups/tracks/Ctrp_GCNPeachBeach.szs:1374268|cups/tracks/Ctrp_MushroomJungle.szs:1826764|cups/tracks/Ctrp_StarryRuins.szs:1593992|cups/tracks/Ctrp_TestCircuit20.szs:438384
+#online|1-Up Cup|cups/tracks/Ctrp_MountainRaceway.szs:1055464|cups/tracks/Ctrp_SNESKoopaBeach1.szs:2153572|cups/tracks/Ctrp_MushroomValley.szs:368980|cups/tracks/Ctrp_SNESMarioCircuit1.szs:814552
+#online|Red Coin Cup|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs:1660308|cups/tracks/Ctrp_Sw2FarawayOasis.szs:1751972|cups/tracks/Ctrp_DaisyShipyard.szs:1600964|cups/tracks/Ctrp_SunsetCity.szs:754855
+#online|Chomp Cup|cups/tracks/Ctrp_PumpkinStadium.szs:860356|cups/tracks/Ctrp_GalaxyRoad.szs:1376528|cups/tracks/Ctrp_EDP455Circuit.szs:1644872|cups/tracks/Ctrp_TourN64KalimariDesert2.szs:1738780
+#online|Diamond Cup|cups/tracks/Ctrp_SpeedwayCircuit.szs:953908|cups/tracks/Ctrp_SpaceRoad.szs:1150996|cups/tracks/Ctrp_UK7CrystalValley.szs:1620336|cups/tracks/Ctrp_FrigidPeaks.szs:969660
+#online|Flag Cup|cups/tracks/Ctrp_N64RoyalRaceway.szs:2215600|cups/tracks/Ctrp_TutorialTrack.szs:1164892|cups/tracks/Ctrp_HazardousPitCircuit.szs:374048|cups/tracks/Ctrp_GBAMarioCircuit.szs:1445964
+#online|Golden Dash Cup|cups/tracks/Ctrp_VaporwayPortway.szs:378180|cups/tracks/Ctrp_SwSkyhighSundae.szs:2126336|cups/tracks/Ctrp_CaveSquare.szs:497004|cups/tracks/Ctrp_WiiRainbowRoad.szs:1333856
+#online|Podoboo Cup|cups/tracks/Ctrp_MushroomIsland.szs:1396608|cups/tracks/Ctrp_MoonlightLoop.szs:533560|cups/tracks/Ctrp_SNESBowserCastle2.szs:1054976|cups/tracks/Ctrp_AcidTerrene.szs:1638524
+#online|Raddish Cup|cups/tracks/Ctrp_PixelPeak.szs:832816|cups/tracks/Ctrp_UnderpassHighway.szs:673280|cups/tracks/Ctrp_DelfinoIsle.szs:1830444|cups/tracks/Ctrp_SNESBowserCastle3.szs:1298516
+#online|Life Mushroom Cup|cups/tracks/Ctrp_SNESKoopaBeach2.szs:801976|cups/tracks/Ctrp_ReCity.szs:727060|cups/tracks/Ctrp_MikusBirthdaySpectacular.szs:1441542|cups/tracks/Ctrp_TropicalHills.szs:1472388
+#online|Boomerang Cup|cups/tracks/Ctrp_SNESVanillaLake2.szs:551244|cups/tracks/Ctrp_SolsticeTundra.szs:1561996|cups/tracks/Ctrp_ASDFCourse.szs:567096|cups/tracks/Ctrp_CanyonRun.szs:1517560
+#online|Fruit Cup|cups/tracks/Ctrp_DSFigure8Circuit.szs:2126208|cups/tracks/Ctrp_RocksideSpeedway.szs:520676|cups/tracks/Ctrp_FullCourseCourse.szs:1640796|cups/tracks/Ctrp_CherryGrove.szs:1646192

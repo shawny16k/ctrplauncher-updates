@@ -54,5 +54,5 @@ Gold Shell Cup|cups/tracks/Ctrp_DSBetaDonkeyCourse.szs|cups/tracks/Ctrp_ThwompCa
 Statue Leaf Cup|cups/tracks/Ctrp_N64YoshiValley.szs|cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs|cups/tracks/Ctrp_TestDivide.szs|cups/tracks/Ctrp_TourNinjaHideaway.szs
 Talking Flower Cup|cups/tracks/Ctrp_N64ToadsTurnpike.szs|cups/tracks/Ctrp_GBABowserCastle2.szs|cups/tracks/Ctrp_SnowHill.szs|cups/tracks/Ctrp_SweetsLand.szs
 Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs|cups/tracks/Ctrp_SRMetalCity.szs|cups/tracks/Ctrp_WiiMoonviewHighway.szs|cups/tracks/Ctrp_LowTierGodsDomain.szs
-Red Coin Cup|cups/tracks/Ctrp_Sw2FarawayOasis.szs|cups/tracks/Ctrp_DaisyShipyard.szs|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs
-Glove Cup|cups/tracks/Ctrp_Sw2MarioCircuit.szs|cups/tracks/Ctrp_PlacidPond.szs|cups/tracks/Ctrp_SweetSweetFortress.szs
+Red Coin Cup|cups/tracks/Ctrp_Sw2FarawayOasis.szs|cups/tracks/Ctrp_SunsetCity.szs|cups/tracks/Ctrp_DaisyShipyard.szs|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs
+Glove Cup|cups/tracks/Ctrp_Sw2MarioCircuit.szs|cups/tracks/Ctrp_PlacidPond.szs|cups/tracks/Ctrp_SweetSweetFortress.szs|cups/tracks/Ctrp_RallyRoad.szs

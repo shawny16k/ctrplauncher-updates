@@ -227,3 +227,5 @@ cups/tracks/Ctrp_YumisOddRaceway.szs
 cups/tracks/Ctrp_YumisOddRacewayChirari.szs
 cups/music/Ctrp_MarianneDesert_F.bcstm
 cups/music/Ctrp_MarianneDesert_N.bcstm
+cups/tracks/Ctrp_RallyRoad.szs
+cups/tracks/Ctrp_SunsetCity.szs
