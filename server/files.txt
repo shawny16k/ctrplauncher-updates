@@ -31,7 +31,7 @@ cups/tracks/Ctrp_DSBetaDonkeyCourse.szs
 cups/tracks/Ctrp_DSBetaWaluigiPinball.szs
 cups/tracks/Ctrp_DSDokanCourse.szs
 cups/tracks/Ctrp_DSFigure8Circuit.szs
-cups/tracks/Ctrp_DSTestCircle.szs
+cups/tracks/Ctrp_DSBetaTestCircle.szs
 cups/tracks/Ctrp_DaisyShipyard.szs
 cups/tracks/Ctrp_DelfinoIsle.szs
 cups/tracks/Ctrp_DesertRuins.szs

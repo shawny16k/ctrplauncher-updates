@@ -47,7 +47,7 @@ Freezie Cup|cups/tracks/Ctrp_Terrydactyland.szs|cups/tracks/Ctrp_CrazyObstacleCo
 Super Leaf Cup|cups/tracks/Ctrp_BlooperSurfingSafari.szs|cups/tracks/Ctrp_HuntrixRaceway.szs|cups/tracks/Ctrp_3LayerCircuit.szs|cups/tracks/Ctrp_SugarRush.szs
 Clock Cup|cups/tracks/Ctrp_GBASunsetWilds.szs|cups/tracks/Ctrp_ThwompCastle4.szs|cups/tracks/Ctrp_SNESGhostValley3.szs|cups/tracks/Ctrp_DisasterRoute.szs
 Medallion Cup|cups/tracks/Ctrp_RamRanch.szs|cups/tracks/Ctrp_RisitasElectrodrome.szs|cups/tracks/Ctrp_GBAMarioCircuit.szs|cups/tracks/Ctrp_StadiumE4.szs
-Balloon Cup|cups/tracks/Ctrp_GBARacingCourse1.szs|cups/tracks/Ctrp_MayhemHive.szs|cups/tracks/Ctrp_BigHole.szs|cups/tracks/Ctrp_DSTestCircle.szs
+Balloon Cup|cups/tracks/Ctrp_GBARacingCourse1.szs|cups/tracks/Ctrp_MayhemHive.szs|cups/tracks/Ctrp_BigHole.szs|cups/tracks/Ctrp_DSBetaTestCircle.szs
 Bone Cup|cups/tracks/Ctrp_Sw2DSDesertHills.szs|cups/tracks/Ctrp_SubspaceFactory.szs|cups/tracks/Ctrp_TestWiFiTest1.szs|cups/tracks/Ctrp_GBACheepCheepIsland.szs
 Horn Cup|cups/tracks/Ctrp_SNESMarioCircuit1.szs|cups/tracks/Ctrp_WiiUBoneDryDunes.szs|cups/tracks/Ctrp_GBACheeseLand.szs|cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs
 Gold Shell Cup|cups/tracks/Ctrp_DSBetaDonkeyCourse.szs|cups/tracks/Ctrp_ThwompCastle.szs|cups/tracks/Ctrp_TourGBASnowLand.szs|cups/tracks/Ctrp_MooMooMoonbase.szs
