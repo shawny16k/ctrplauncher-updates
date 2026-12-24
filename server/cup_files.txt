@@ -28,7 +28,7 @@ Podoboo Cup|cups/tracks/Ctrp_MeltingMagmaMelee.szs|cups/tracks/Ctrp_MushroomIsla
 Raddish Cup|cups/tracks/Ctrp_DesertRuins.szs|cups/tracks/Ctrp_PixelPeak.szs|cups/tracks/Ctrp_UnderpassHighway.szs|cups/tracks/Ctrp_DelfinoIsle.szs
 Ring Cup|cups/tracks/Ctrp_CrystalValley.szs|cups/tracks/Ctrp_GK2BowserCastle.szs|cups/tracks/Ctrp_WiiToadsFactory.szs|cups/tracks/Ctrp_UK7GBARainbowRoad.szs
 Spiky Cup|cups/tracks/Ctrp_SNESChocoIsland1.szs|cups/tracks/Ctrp_MariosIsland.szs|cups/tracks/Ctrp_PapercraftedPlains.szs|cups/tracks/Ctrp_MoonviewMountain.szs
-Stache Cup|cups/tracks/Ctrp_GCNDKMountain.szs|cups/tracks/Ctrp_WiiMarioCircuit.szs|cups/tracks/Ctrp_RezwayII.szs
+Stache Cup|cups/tracks/Ctrp_GCNDKMountain.szs|cups/tracks/Ctrp_WiiMarioCircuit.szs|cups/tracks/Ctrp_GCNWaluigiStadium.szs|cups/tracks/Ctrp_RezwayII.szs
 P-Switch Cup|cups/tracks/Ctrp_AstronomicalRoad.szs|cups/tracks/Ctrp_NightmareTower.szs|cups/tracks/Ctrp_YumisOddRacewayChirari.szs|cups/tracks/Ctrp_SunkenCityRun.szs
 Turnip Cup|cups/tracks/Ctrp_WiiMooMooMeadows.szs|cups/tracks/Ctrp_TourGBALuigiCircuit.szs|cups/tracks/Ctrp_SecretJungle.szs|cups/tracks/Ctrp_EllieStarlySnowland.szs
 Drill Cup|cups/tracks/Ctrp_OasisDesert.szs|cups/tracks/Ctrp_DSBetaWaluigiPinball.szs|cups/tracks/Ctrp_MountainClimber.szs|cups/tracks/Ctrp_GCNRainbowRoad.szs
@@ -36,7 +36,7 @@ Bee Cup|cups/tracks/Ctrp_TestTrack.szs|cups/tracks/Ctrp_UK7SNESGhostValley1.szs|
 Paintbrush Cup|cups/tracks/Ctrp_NeoDriftway.szs|cups/tracks/Ctrp_MushroomForest.szs|cups/tracks/Ctrp_SketchupRace.szs|cups/tracks/Ctrp_ColourCircuit.szs
 Gold Flower Cup|cups/tracks/Ctrp_TropicalHills.szs|cups/tracks/Ctrp_CastleGorge.szs|cups/tracks/Ctrp_PenisCircuit.szs|cups/tracks/Ctrp_MarianneDesert.szs|cups/music/Ctrp_MarianneDesert_N.bcstm|cups/music/Ctrp_MarianneDesert_F.bcstm
 Poison Cup|cups/tracks/Ctrp_PowerCity.szs|cups/tracks/Ctrp_GCNDryDryDesert.szs|cups/tracks/Ctrp_SNESBowserCastle3.szs|cups/tracks/Ctrp_SimpleCliffs.szs
-Piranha Plant Cup|cups/tracks/Ctrp_OmoriCircuit.szs|cups/tracks/Ctrp_TosteranaTrek.szs|cups/tracks/Ctrp_ASDFCity.szs|cups/tracks/Ctrp_PipeUnderworld.szs
+Piranha Plant Cup|cups/tracks/Ctrp_OmoriCircuit.szs|cups/tracks/Ctrp_TostarenaTrek.szs|cups/tracks/Ctrp_ASDFCity.szs|cups/tracks/Ctrp_PipeUnderworld.szs
 Vine Cup|cups/tracks/Ctrp_ThwompCastle2.szs|cups/tracks/Ctrp_FrozenFloodedCity.szs|cups/tracks/Ctrp_MultiWorldRaceway.szs|cups/tracks/Ctrp_MitosIsland.szs
 Brick Cup|cups/tracks/Ctrp_PapusPyramid.szs|cups/tracks/Ctrp_ThwompCrater.szs|cups/tracks/Ctrp_BirdoCircuit.szs|cups/tracks/Ctrp_WiiBowsersCastle.szs
 Chomp Cup|cups/tracks/Ctrp_PumpkinStadium.szs|cups/tracks/Ctrp_GalaxyRoad.szs|cups/tracks/Ctrp_EDP455Circuit.szs|cups/tracks/Ctrp_TourN64KalimariDesert2.szs
@@ -56,3 +56,4 @@ Talking Flower Cup|cups/tracks/Ctrp_N64ToadsTurnpike.szs|cups/tracks/Ctrp_GBABow
 Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs|cups/tracks/Ctrp_SRMetalCity.szs|cups/tracks/Ctrp_WiiMoonviewHighway.szs|cups/tracks/Ctrp_LowTierGodsDomain.szs
 Red Coin Cup|cups/tracks/Ctrp_Sw2FarawayOasis.szs|cups/tracks/Ctrp_SunsetCity.szs|cups/tracks/Ctrp_DaisyShipyard.szs|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs
 Glove Cup|cups/tracks/Ctrp_Sw2MarioCircuit.szs|cups/tracks/Ctrp_PlacidPond.szs|cups/tracks/Ctrp_SweetSweetFortress.szs|cups/tracks/Ctrp_RallyRoad.szs
+Thunder Cloud Cup|cups/tracks/Ctrp_BowserJrsCastle.szs|cups/tracks/Ctrp_PeachsCastle.szs|cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs|cups/tracks/Ctrp_TropicalCloudway.szs

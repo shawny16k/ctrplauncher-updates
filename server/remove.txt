@@ -3,3 +3,4 @@ cups/tracks/Placeholder.szs
 cups/music/Placeholder_N.bcstm
 cups/music/Placeholder_F.bcstm
 cups/tracks/Ctrp_DSTestCircle.szs
+cups/tracks/Ctrp_TosteranaTrek.szs
