@@ -1,5 +1,5 @@
-# version 35
-40927bd8fc9a3e2dcd930def55683c8332d61e428935bec1d63d46232a0a5f01  plugin/ctrp.3gx
+# version 36
+a55f57d21d5861a2ed6ab81cc679acaae3ff903d77e3c07eb808fca35195921f  plugin/ctrp.3gx
 e7bf95de4d2979653669dae6c4d9028b4dc30433dd68a7dae5b236c8749066a1  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
@@ -235,3 +235,240 @@ ca9a5f34285349fcc8a9ae9a43560489afb88b57318250c2819661238d79ef77  cups/tracks/Ct
 b4d16119992757faafefea16e1560c435a80e34e996c1d7f43ba757ecfad667d  cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/Ctrp_TropicalCloudway.szs
 d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ctrp_GCNWaluigiStadium.szs
+#size 1288095 plugin/ctrp.3gx
+#size 14751 cups/list.txt
+#size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
+#size 968880 cups/tracks/Ctrp_ASDFCity.szs
+#size 567096 cups/tracks/Ctrp_ASDFCourse.szs online
+#size 1638524 cups/tracks/Ctrp_AcidTerrene.szs online
+#size 979160 cups/tracks/Ctrp_AnonymousMansion.szs
+#size 2081940 cups/tracks/Ctrp_Arctic.szs
+#size 701408 cups/tracks/Ctrp_AstronomicalRoad.szs
+#size 1028393 cups/tracks/Ctrp_BigHole.szs
+#size 1948940 cups/tracks/Ctrp_BirdoCircuit.szs
+#size 1537728 cups/tracks/Ctrp_BlooperSurfingSafari.szs online
+#size 1405320 cups/tracks/Ctrp_BlueLoop.szs online
+#size 2327964 cups/tracks/Ctrp_BlueLoop2.szs
+#size 1201084 cups/tracks/Ctrp_CTCanyon.szs
+#size 1517560 cups/tracks/Ctrp_CanyonRun.szs online
+#size 2124508 cups/tracks/Ctrp_CastleGorge.szs
+#size 629752 cups/tracks/Ctrp_CastleGrounds.szs
+#size 924256 cups/tracks/Ctrp_CaveMountains.szs
+#size 497004 cups/tracks/Ctrp_CaveSquare.szs online
+#size 1646192 cups/tracks/Ctrp_CherryGrove.szs online
+#size 1381140 cups/tracks/Ctrp_CoastalHotel.szs
+#size 2573956 cups/tracks/Ctrp_CollapsedRuins.szs
+#size 1134340 cups/tracks/Ctrp_ColourCircuit.szs
+#size 690828 cups/tracks/Ctrp_CrazyCanyon.szs
+#size 1219336 cups/tracks/Ctrp_CrazyCanyon2.szs online
+#size 1574236 cups/tracks/Ctrp_CrazyObstacleCourse.szs
+#size 1581776 cups/tracks/Ctrp_CrystalDungeon.szs
+#size 963716 cups/tracks/Ctrp_CrystalValley.szs
+#size 1445244 cups/tracks/Ctrp_DSBetaDonkeyCourse.szs
+#size 805776 cups/tracks/Ctrp_DSBetaWaluigiPinball.szs
+#size 437150 cups/tracks/Ctrp_DSDokanCourse.szs
+#size 2126208 cups/tracks/Ctrp_DSFigure8Circuit.szs online
+#size 380544 cups/tracks/Ctrp_DSBetaTestCircle.szs
+#size 1600964 cups/tracks/Ctrp_DaisyShipyard.szs online
+#size 1830444 cups/tracks/Ctrp_DelfinoIsle.szs online
+#size 1188384 cups/tracks/Ctrp_DesertRuins.szs
+#size 1980736 cups/tracks/Ctrp_DisasterRoute.szs
+#size 1644872 cups/tracks/Ctrp_EDP455Circuit.szs online
+#size 2343396 cups/tracks/Ctrp_EllieStarlySnowland.szs
+#size 1263808 cups/tracks/Ctrp_FlashRuins.szs
+#size 1128944 cups/tracks/Ctrp_FreezelayMountains.szs
+#size 969660 cups/tracks/Ctrp_FrigidPeaks.szs online
+#size 1348108 cups/tracks/Ctrp_FrostyMountains.szs
+#size 1953820 cups/tracks/Ctrp_FrozenFloodedCity.szs
+#size 2514944 cups/tracks/Ctrp_FrozenHillside.szs
+#size 1640796 cups/tracks/Ctrp_FullCourseCourse.szs online
+#size 1421756 cups/tracks/Ctrp_GBABowserCastle2.szs
+#size 1742752 cups/tracks/Ctrp_GBACheepCheepIsland.szs online
+#size 1697716 cups/tracks/Ctrp_GBACheeseLand.szs
+#size 1445964 cups/tracks/Ctrp_GBAMarioCircuit.szs online
+#size 596739 cups/tracks/Ctrp_GBARacingCourse1.szs
+#size 1179484 cups/tracks/Ctrp_GBARibbonRoad.szs online
+#size 1248088 cups/tracks/Ctrp_GBASnowLand.szs online
+#size 1408492 cups/tracks/Ctrp_GBASunsetWilds.szs
+#size 1589408 cups/tracks/Ctrp_GBASweetPeachCircuit.szs
+#size 2226120 cups/tracks/Ctrp_GBAWendysRaceway.szs
+#size 1625776 cups/tracks/Ctrp_GCNDKMountain.szs
+#size 2478460 cups/tracks/Ctrp_GCNDryDryDesert.szs
+#size 1374268 cups/tracks/Ctrp_GCNPeachBeach.szs online
+#size 2124988 cups/tracks/Ctrp_GCNRainbowRoad.szs
+#size 1159248 cups/tracks/Ctrp_GCNSherbetLand.szs
+#size 1409884 cups/tracks/Ctrp_GK2BowserCastle.szs
+#size 1566896 cups/tracks/Ctrp_GK6ParatroopaCastle.szs
+#size 1376528 cups/tracks/Ctrp_GalaxyRoad.szs online
+#size 799312 cups/tracks/Ctrp_GhostValleyDX.szs
+#size 2114780 cups/tracks/Ctrp_GinormousCastle.szs
+#size 1458844 cups/tracks/Ctrp_GlideHigh.szs online
+#size 374048 cups/tracks/Ctrp_HazardousPitCircuit.szs online
+#size 1601948 cups/tracks/Ctrp_HuntrixRaceway.szs online
+#size 713904 cups/tracks/Ctrp_IslandCircuit.szs online
+#size 687032 cups/tracks/Ctrp_LGBTQRoad.szs
+#size 2011956 cups/tracks/Ctrp_LastWorld.szs
+#size 732416 cups/tracks/Ctrp_LatentSpace.szs online
+#size 1449860 cups/tracks/Ctrp_LavaLand.szs online
+#size 1077980 cups/tracks/Ctrp_LowTierGodsDomain.szs
+#size 1802940 cups/tracks/Ctrp_MarianneDesert.szs
+#size 1334244 cups/tracks/Ctrp_MariosIsland.szs online
+#size 1255861 cups/tracks/Ctrp_MayhemHive.szs
+#size 1022516 cups/tracks/Ctrp_MearestHighway.szs
+#size 1282896 cups/tracks/Ctrp_MeltingMagmaMelee.szs
+#size 317272 cups/tracks/Ctrp_MidnightSpeedway.szs
+#size 1441542 cups/tracks/Ctrp_MikusBirthdaySpectacular.szs online
+#size 470424 cups/tracks/Ctrp_MinecraftKart.szs
+#size 838704 cups/tracks/Ctrp_MitosIsland.szs
+#size 1433992 cups/tracks/Ctrp_MooMooMoonbase.szs
+#size 533560 cups/tracks/Ctrp_MoonlightLoop.szs online
+#size 1240660 cups/tracks/Ctrp_MoonviewMountain.szs
+#size 1180032 cups/tracks/Ctrp_MountMagmeow.szs
+#size 2444204 cups/tracks/Ctrp_MountainClimber.szs online
+#size 1055464 cups/tracks/Ctrp_MountainRaceway.szs online
+#size 1786019 cups/tracks/Ctrp_MultiWorldRaceway.szs
+#size 2485408 cups/tracks/Ctrp_MushroomForest.szs
+#size 1396608 cups/tracks/Ctrp_MushroomIsland.szs online
+#size 1826764 cups/tracks/Ctrp_MushroomJungle.szs online
+#size 368980 cups/tracks/Ctrp_MushroomValley.szs online
+#size 650040 cups/tracks/Ctrp_MySimsRaceway.szs
+#size 2215600 cups/tracks/Ctrp_N64RoyalRaceway.szs online
+#size 1482604 cups/tracks/Ctrp_N64ToadsTurnpike.szs
+#size 1889792 cups/tracks/Ctrp_N64WarioStadium.szs
+#size 1129332 cups/tracks/Ctrp_N64YoshiValley.szs
+#size 1402012 cups/tracks/Ctrp_NeoDriftway.szs
+#size 1424728 cups/tracks/Ctrp_NightHarbour.szs
+#size 624756 cups/tracks/Ctrp_NightmareTower.szs
+#size 1014312 cups/tracks/Ctrp_NoshiIsland.szs
+#size 786084 cups/tracks/Ctrp_OasisDesert.szs
+#size 787148 cups/tracks/Ctrp_OkirakuCircuit.szs
+#size 737124 cups/tracks/Ctrp_OldCenturyCastle.szs
+#size 350244 cups/tracks/Ctrp_OmoriCircuit.szs
+#size 1309416 cups/tracks/Ctrp_PHBHighSchool.szs
+#size 2224568 cups/tracks/Ctrp_PapercraftedPlains.szs online
+#size 1883824 cups/tracks/Ctrp_PapusPyramid.szs
+#size 666612 cups/tracks/Ctrp_PenisCircuit.szs
+#size 1835460 cups/tracks/Ctrp_PipePipePlanet.szs
+#size 2140812 cups/tracks/Ctrp_PipeUnderworld.szs
+#size 832816 cups/tracks/Ctrp_PixelPeak.szs online
+#size 1702384 cups/tracks/Ctrp_PlacidPond.szs
+#size 1622036 cups/tracks/Ctrp_PlasticRoad.szs
+#size 824156 cups/tracks/Ctrp_PoisonSwamp.szs
+#size 698868 cups/tracks/Ctrp_PowerCity.szs
+#size 860356 cups/tracks/Ctrp_PumpkinStadium.szs online
+#size 678980 cups/tracks/Ctrp_RMXGhostValley1.szs
+#size 1535188 cups/tracks/Ctrp_RamRanch.szs
+#size 727060 cups/tracks/Ctrp_ReCity.szs online
+#size 2346620 cups/tracks/Ctrp_RedCarpetRoad.szs
+#size 416384 cups/tracks/Ctrp_RedSectorA.szs
+#size 1205280 cups/tracks/Ctrp_RezwayII.szs
+#size 1178168 cups/tracks/Ctrp_RisitasElectrodrome.szs
+#size 520676 cups/tracks/Ctrp_RocksideSpeedway.szs online
+#size 2258288 cups/tracks/Ctrp_Route8.szs
+#size 1054976 cups/tracks/Ctrp_SNESBowserCastle2.szs online
+#size 1298516 cups/tracks/Ctrp_SNESBowserCastle3.szs online
+#size 645972 cups/tracks/Ctrp_SNESChocoIsland1.szs online
+#size 522752 cups/tracks/Ctrp_SNESDonutPlains1.szs
+#size 990108 cups/tracks/Ctrp_SNESGhostValley1.szs
+#size 1207804 cups/tracks/Ctrp_SNESGhostValley3.szs
+#size 2153572 cups/tracks/Ctrp_SNESKoopaBeach1.szs online
+#size 801976 cups/tracks/Ctrp_SNESKoopaBeach2.szs online
+#size 814552 cups/tracks/Ctrp_SNESMarioCircuit1.szs online
+#size 626945 cups/tracks/Ctrp_SNESMarioCircuit4.szs
+#size 1293560 cups/tracks/Ctrp_SNESVanillaLake1.szs
+#size 551244 cups/tracks/Ctrp_SNESVanillaLake2.szs online
+#size 1209964 cups/tracks/Ctrp_SRMetalCity.szs
+#size 1230560 cups/tracks/Ctrp_SajasStadium.szs
+#size 2565300 cups/tracks/Ctrp_SeafrontLagoon.szs online
+#size 2563028 cups/tracks/Ctrp_SeasideRoad.szs
+#size 829756 cups/tracks/Ctrp_SecretJungle.szs
+#size 502824 cups/tracks/Ctrp_SecretSlide1.szs
+#size 616292 cups/tracks/Ctrp_SimpleCliffs.szs
+#size 553308 cups/tracks/Ctrp_SketchupRace.szs
+#size 1612124 cups/tracks/Ctrp_SlotCircuit.szs
+#size 966084 cups/tracks/Ctrp_SmellySewer.szs
+#size 939624 cups/tracks/Ctrp_SmogMountain.szs
+#size 1253144 cups/tracks/Ctrp_SnowHill.szs
+#size 1561996 cups/tracks/Ctrp_SolsticeTundra.szs online
+#size 1150996 cups/tracks/Ctrp_SpaceRoad.szs online
+#size 953908 cups/tracks/Ctrp_SpeedwayCircuit.szs online
+#size 1011920 cups/tracks/Ctrp_SpicyChallengeRace.szs
+#size 1076944 cups/tracks/Ctrp_SpookyPier.szs
+#size 1497072 cups/tracks/Ctrp_StadiumE4.szs
+#size 1922608 cups/tracks/Ctrp_StarlitSanctuary.szs
+#size 1593992 cups/tracks/Ctrp_StarryRuins.szs online
+#size 2027952 cups/tracks/Ctrp_StereoMadness.szs
+#size 649100 cups/tracks/Ctrp_SterilePlant.szs
+#size 831176 cups/tracks/Ctrp_SubspaceFactory.szs online
+#size 1944704 cups/tracks/Ctrp_SugarRush.szs online
+#size 2301988 cups/tracks/Ctrp_SunkenCityRun.szs
+#size 1924664 cups/tracks/Ctrp_SuzukaCircuit.szs
+#size 1330204 cups/tracks/Ctrp_Sw2CrownCity.szs
+#size 1504412 cups/tracks/Ctrp_Sw2DSDesertHills.szs online
+#size 1484252 cups/tracks/Ctrp_Sw2DandelionDepths.szs
+#size 1751972 cups/tracks/Ctrp_Sw2FarawayOasis.szs online
+#size 1486128 cups/tracks/Ctrp_Sw2MarioCircuit.szs
+#size 1441752 cups/tracks/Ctrp_SwGBASkyGarden.szs online
+#size 2126336 cups/tracks/Ctrp_SwSkyhighSundae.szs online
+#size 1515680 cups/tracks/Ctrp_SweetCakeVolcano.szs online
+#size 622200 cups/tracks/Ctrp_SweetSweetFortress.szs
+#size 2285444 cups/tracks/Ctrp_SweetsLand.szs
+#size 2068536 cups/tracks/Ctrp_Terrydactyland.szs
+#size 438384 cups/tracks/Ctrp_TestCircuit20.szs online
+#size 438652 cups/tracks/Ctrp_TestDivide.szs
+#size 727140 cups/tracks/Ctrp_TestTrack.szs online
+#size 1020056 cups/tracks/Ctrp_TestWiFiTest1.szs online
+#size 1455704 cups/tracks/Ctrp_TheBigMaze.szs
+#size 1660308 cups/tracks/Ctrp_TheDemiseOfAtlantis.szs online
+#size 672692 cups/tracks/Ctrp_TheSkeld.szs
+#size 747101 cups/tracks/Ctrp_ThwompCastle.szs
+#size 978652 cups/tracks/Ctrp_ThwompCastle1.szs online
+#size 1373536 cups/tracks/Ctrp_ThwompCastle2.szs
+#size 740896 cups/tracks/Ctrp_ThwompCastle3.szs online
+#size 1519736 cups/tracks/Ctrp_ThwompCastle4.szs
+#size 1085980 cups/tracks/Ctrp_ThwompCrater.szs
+#size 1518768 cups/tracks/Ctrp_ThwompFactory.szs
+#size 1190616 cups/tracks/Ctrp_TomodachiIsland.szs
+#size 2539712 cups/tracks/Ctrp_TostarenaTrek.szs
+#size 1400472 cups/tracks/Ctrp_TourGBALuigiCircuit.szs
+#size 1530104 cups/tracks/Ctrp_TourGBASnowLand.szs
+#size 1738780 cups/tracks/Ctrp_TourN64KalimariDesert2.szs online
+#size 1960872 cups/tracks/Ctrp_TourNinjaHideaway.szs
+#size 1472388 cups/tracks/Ctrp_TropicalHills.szs online
+#size 1164892 cups/tracks/Ctrp_TutorialTrack.szs online
+#size 1620336 cups/tracks/Ctrp_UK7CrystalValley.szs online
+#size 1327508 cups/tracks/Ctrp_UK7GBARainbowRoad.szs
+#size 1826924 cups/tracks/Ctrp_UK7SNESGhostValley1.szs
+#size 673280 cups/tracks/Ctrp_UnderpassHighway.szs online
+#size 1031728 cups/tracks/Ctrp_UnderwaterWRLD.szs
+#size 378180 cups/tracks/Ctrp_VaporwayPortway.szs online
+#size 386212 cups/tracks/Ctrp_WaterRoad.szs
+#size 2556608 cups/tracks/Ctrp_WiiBowsersCastle.szs
+#size 2105272 cups/tracks/Ctrp_WiiDaisyCircuit.szs online
+#size 1695640 cups/tracks/Ctrp_WiiDryDryRuins.szs
+#size 1830772 cups/tracks/Ctrp_WiiGrumbleVolcano.szs
+#size 1638520 cups/tracks/Ctrp_WiiLuigiCircuit.szs
+#size 2362200 cups/tracks/Ctrp_WiiMarioCircuit.szs
+#size 1643504 cups/tracks/Ctrp_WiiMooMooMeadows.szs
+#size 2009552 cups/tracks/Ctrp_WiiMoonviewHighway.szs online
+#size 1333856 cups/tracks/Ctrp_WiiRainbowRoad.szs online
+#size 2447804 cups/tracks/Ctrp_WiiToadsFactory.szs
+#size 1750840 cups/tracks/Ctrp_WiiUBoneDryDunes.szs
+#size 606080 cups/tracks/Ctrp_WiiUExcitebikeArena.szs online
+#size 1614668 cups/tracks/Ctrp_WiiUMarioKartStadium.szs
+#size 1097532 cups/tracks/Ctrp_WiiUSunshineAirport.szs
+#size 2086424 cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs
+#size 1722696 cups/tracks/Ctrp_WiiUThwompRuins.szs
+#size 1095928 cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs
+#size 859728 cups/tracks/Ctrp_YumisOddRaceway.szs
+#size 2230604 cups/tracks/Ctrp_YumisOddRacewayChirari.szs
+#size 6217024 cups/music/Ctrp_MarianneDesert_F.bcstm
+#size 11473152 cups/music/Ctrp_MarianneDesert_N.bcstm
+#size 1151961 cups/tracks/Ctrp_RallyRoad.szs
+#size 754855 cups/tracks/Ctrp_SunsetCity.szs online
+#size 850152 cups/tracks/Ctrp_BowserJrsCastle.szs online
+#size 1365248 cups/tracks/Ctrp_PeachsCastle.szs online
+#size 2070692 cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs
+#size 1780842 cups/tracks/Ctrp_TropicalCloudway.szs online
+#size 1668732 cups/tracks/Ctrp_GCNWaluigiStadium.szs
+#size 4092864 launcher/ctrplauncher.cia
