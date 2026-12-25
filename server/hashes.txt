@@ -1,6 +1,6 @@
-# version 48
-dc0076affb8c56ae378c09095f72418e0fad7e4807c1acc7b9b4d1b0d61d6e0e  plugin/ctrp.3gx
-e7bf95de4d2979653669dae6c4d9028b4dc30433dd68a7dae5b236c8749066a1  cups/list.txt
+# version 49
+896c4b247bd6f5ae70b4ae0b5ea6cd3d1ebe1a5645b37a4c4c6795292a3d71b6  plugin/ctrp.3gx
+9bc982193d20467f933fd04653b9d0f56e6040fc1515e024056abe92d5004e37  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
 0ace374e9950e56e0f3dd0ea1d4ae7ccc2a3d1518799151e5f8feb08e1141961  cups/tracks/Ctrp_ASDFCourse.szs
@@ -218,7 +218,7 @@ f3dabca635031d7d3484506a94e394945e2327bc7164708fed86c16b85fc1c5c  cups/tracks/Ct
 204d876d2b7166c9ad0ff44b37ef16e240e71a3cf594ef93b74978e14ae2f49a  cups/tracks/Ctrp_WiiRainbowRoad.szs
 a81c39435e5c10115b24e24b032baebe6bc8892a351363e0585a1236c6dd217b  cups/tracks/Ctrp_WiiToadsFactory.szs
 8ee5ee189d098899dc5606a04d4c0a019ec9f31a5b04f110893552e20a1a0830  cups/tracks/Ctrp_WiiUBoneDryDunes.szs
-f6d21e9840db530ea9682ea7f9b4f276932a2534cf0e114cdfcebeabe6fef17d  cups/tracks/Ctrp_WiiUExcitebikeArena.szs
+f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/Ctrp_WiiUExcitebikeArena.szs
 016307ebe4fe1b8bb229598f9de2490acfd3006773c119b73ee319791552e7aa  cups/tracks/Ctrp_WiiUMarioKartStadium.szs
 01db9d228ad6826b41cbd4f6036f996dff976e5a3de2f8c5ad986a1b98228dac  cups/tracks/Ctrp_WiiUSunshineAirport.szs
 a6e726dcf83c40cf99992cc96116b118f6163f75e5b00309eb70f2c3d3790457  cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs
@@ -228,6 +228,8 @@ f81ce2e0efbc0367c01488e31ebd187b2819b5cea89dc6864240af5bfaa56e8b  cups/tracks/Ct
 89cb2cba8b2f1ee098cb31b210cb448ad19807a5c4cf3ca5b15e79187fe2a538  cups/tracks/Ctrp_YumisOddRacewayChirari.szs
 58f1b96a1e80f7ee671be76af235433282ba255be3ac73847484f158a77cffae  cups/music/Ctrp_MarianneDesert_F.bcstm
 f4c7a290d60ee6297f77e9697c54f79fcfc5b4d95dfe138e31a9e748e9de0ab5  cups/music/Ctrp_MarianneDesert_N.bcstm
+938aed415c63a00940484eb0970c62d65dd6f673bdc03c04a3d50f11026bbaa2  cups/music/Ctrp_WiiUExcitebikeArena_N.bcstm
+093fe4f4bcdfa8c596266dc822678ef29f4977d0bd39017d56e9ba3c4f135c81  cups/music/Ctrp_WiiUExcitebikeArena_F.bcstm
 55c430dc9cfb9b1ef40c155c2a834b6bc4ab049a1652bb5462897cffabac62b2  cups/tracks/Ctrp_RallyRoad.szs
 a29958ef610dc45e74f7a4ecd2314d29b3594190e42db3a97ef23495a508471f  cups/tracks/Ctrp_SunsetCity.szs
 ca9a5f34285349fcc8a9ae9a43560489afb88b57318250c2819661238d79ef77  cups/tracks/Ctrp_BowserJrsCastle.szs
@@ -236,7 +238,7 @@ b4d16119992757faafefea16e1560c435a80e34e996c1d7f43ba757ecfad667d  cups/tracks/Ct
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/Ctrp_TropicalCloudway.szs
 d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ctrp_GCNWaluigiStadium.szs
 #size 1388445 plugin/ctrp.3gx
-#size 14751 cups/list.txt
+#size 14961 cups/list.txt
 #size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
 #size 968880 cups/tracks/Ctrp_ASDFCity.szs
 #size 567096 cups/tracks/Ctrp_ASDFCourse.szs online
@@ -454,7 +456,7 @@ d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ct
 #size 1333856 cups/tracks/Ctrp_WiiRainbowRoad.szs online
 #size 2447804 cups/tracks/Ctrp_WiiToadsFactory.szs
 #size 1750840 cups/tracks/Ctrp_WiiUBoneDryDunes.szs
-#size 606080 cups/tracks/Ctrp_WiiUExcitebikeArena.szs online
+#size 1875300 cups/tracks/Ctrp_WiiUExcitebikeArena.szs online
 #size 1614668 cups/tracks/Ctrp_WiiUMarioKartStadium.szs
 #size 1097532 cups/tracks/Ctrp_WiiUSunshineAirport.szs
 #size 2086424 cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs
@@ -464,6 +466,8 @@ d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ct
 #size 2230604 cups/tracks/Ctrp_YumisOddRacewayChirari.szs
 #size 6217024 cups/music/Ctrp_MarianneDesert_F.bcstm
 #size 11473152 cups/music/Ctrp_MarianneDesert_N.bcstm
+#size 2095104 cups/music/Ctrp_WiiUExcitebikeArena_N.bcstm online
+#size 1702080 cups/music/Ctrp_WiiUExcitebikeArena_F.bcstm online
 #size 1151961 cups/tracks/Ctrp_RallyRoad.szs
 #size 754855 cups/tracks/Ctrp_SunsetCity.szs online
 #size 850152 cups/tracks/Ctrp_BowserJrsCastle.szs online

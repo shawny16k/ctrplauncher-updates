@@ -13,7 +13,7 @@ Red Shell Cup|cups/tracks/Ctrp_CrazyCanyon2.szs|cups/tracks/Ctrp_SweetCakeVolcan
 Pipe Cup|cups/tracks/Ctrp_SterilePlant.szs|cups/tracks/Ctrp_SNESMarioCircuit4.szs|cups/tracks/Ctrp_DSDokanCourse.szs|cups/tracks/Ctrp_SmellySewer.szs
 Life Mushroom Cup|cups/tracks/Ctrp_SNESKoopaBeach2.szs|cups/tracks/Ctrp_ReCity.szs|cups/tracks/Ctrp_CrazyCanyon.szs|cups/tracks/Ctrp_MikusBirthdaySpectacular.szs
 Snowball Cup|cups/tracks/Ctrp_BlueLoop2.szs|cups/tracks/Ctrp_SmogMountain.szs|cups/tracks/Ctrp_SNESGhostValley1.szs|cups/tracks/Ctrp_GCNSherbetLand.szs
-Spiny Cup|cups/tracks/Ctrp_WiiUExcitebikeArena.szs|cups/tracks/Ctrp_StereoMadness.szs|cups/tracks/Ctrp_GlideHigh.szs|cups/tracks/Ctrp_IslandCircuit.szs
+Spiny Cup|cups/tracks/Ctrp_WiiUExcitebikeArena.szs|cups/music/Ctrp_WiiUExcitebikeArena_N.bcstm|cups/music/Ctrp_WiiUExcitebikeArena_F.bcstm|cups/tracks/Ctrp_StereoMadness.szs|cups/tracks/Ctrp_GlideHigh.szs|cups/tracks/Ctrp_IslandCircuit.szs
 Candy Cup|cups/tracks/Ctrp_GBASweetPeachCircuit.szs|cups/tracks/Ctrp_CollapsedRuins.szs|cups/tracks/Ctrp_WiiUMarioKartStadium.szs|cups/tracks/Ctrp_LGBTQRoad.szs
 Clam Cup|cups/tracks/Ctrp_SajasStadium.szs|cups/tracks/Ctrp_WiiDaisyCircuit.szs|cups/tracks/Ctrp_WaterRoad.szs|cups/tracks/Ctrp_SuzukaCircuit.szs
 Diamond Cup|cups/tracks/Ctrp_SpeedwayCircuit.szs|cups/tracks/Ctrp_Sw2DandelionDepths.szs|cups/tracks/Ctrp_SpaceRoad.szs|cups/tracks/Ctrp_UK7CrystalValley.szs
