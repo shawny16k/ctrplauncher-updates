@@ -1,5 +1,5 @@
-# version 57
-484204e577928ee55498e8caebd107333f059943ff0e8df519a0d0af490a4879  plugin/ctrp.3gx
+# version 58
+efec62ebacef8cf193f6fb7689e2de5c414c14740ccc10846e6b86bde8a34375  plugin/ctrp.3gx
 9bc982193d20467f933fd04653b9d0f56e6040fc1515e024056abe92d5004e37  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
@@ -237,7 +237,7 @@ ca9a5f34285349fcc8a9ae9a43560489afb88b57318250c2819661238d79ef77  cups/tracks/Ct
 b4d16119992757faafefea16e1560c435a80e34e996c1d7f43ba757ecfad667d  cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/Ctrp_TropicalCloudway.szs
 d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ctrp_GCNWaluigiStadium.szs
-#size 1427822 plugin/ctrp.3gx
+#size 1428555 plugin/ctrp.3gx
 #size 14961 cups/list.txt
 #size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
 #size 968880 cups/tracks/Ctrp_ASDFCity.szs
