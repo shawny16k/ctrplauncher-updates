@@ -27,7 +27,7 @@ Raddish Cup|cups/tracks/Ctrp_DesertRuins.szs:1188384|cups/tracks/Ctrp_PixelPeak.
 Spiky Cup|cups/tracks/Ctrp_SNESChocoIsland1.szs:645972|cups/tracks/Ctrp_MariosIsland.szs:1334244|cups/tracks/Ctrp_PapercraftedPlains.szs:2224568|cups/tracks/Ctrp_MoonviewMountain.szs:1240660
 P-Switch Cup|cups/tracks/Ctrp_AstronomicalRoad.szs:701408|cups/tracks/Ctrp_NightmareTower.szs:624756|cups/tracks/Ctrp_YumisOddRacewayChirari.szs:2230604|cups/tracks/Ctrp_SunkenCityRun.szs:2301988
 Podoboo Cup|cups/tracks/Ctrp_MeltingMagmaMelee.szs:1282896|cups/tracks/Ctrp_MushroomIsland.szs:1396608|cups/tracks/Ctrp_MoonlightLoop.szs:533560|cups/tracks/Ctrp_SNESBowserCastle2.szs:1054976
-Ring Cup|cups/tracks/Ctrp_CrystalValley.szs:963716|cups/tracks/Ctrp_GK2BowserCastle.szs:1409884|cups/tracks/Ctrp_WiiToadsFactory.szs:2447804|cups/tracks/Ctrp_UK7GBARainbowRoad.szs:1327508
+Ring Cup|cups/tracks/Ctrp_CrystalValley.szs:963716|cups/tracks/Ctrp_GK2BowserCastle.szs:1409884|cups/tracks/Ctrp_WiiToadsFactory.szs:2398115|cups/music/Ctrp_WiiToadsFactory_N.bcstm:3076736|cups/music/Ctrp_WiiToadsFactory_F.bcstm:2479264|cups/music/Ctrp_WiiToadsFactory_alarm.pcm:20980|cups/tracks/Ctrp_UK7GBARainbowRoad.szs:1327508
 Stache Cup|cups/tracks/Ctrp_GCNDKMountain.szs:1625776|cups/tracks/Ctrp_WiiMarioCircuit.szs:2362200|cups/tracks/Ctrp_GCNWaluigiStadium.szs:1668732|cups/tracks/Ctrp_RezwayII.szs:1205280
 Turnip Cup|cups/tracks/Ctrp_WiiMooMooMeadows.szs:1643504|cups/tracks/Ctrp_TourGBALuigiCircuit.szs:1400472|cups/tracks/Ctrp_SecretJungle.szs:829756|cups/tracks/Ctrp_EllieStarlySnowland.szs:2343396
 Drill Cup|cups/tracks/Ctrp_OasisDesert.szs:786084|cups/tracks/Ctrp_DSBetaWaluigiPinball.szs:805776|cups/tracks/Ctrp_MountainClimber.szs:2444204|cups/tracks/Ctrp_GCNRainbowRoad.szs:2124988

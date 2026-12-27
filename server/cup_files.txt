@@ -26,7 +26,7 @@ Lantern Cup|cups/tracks/Ctrp_MearestHighway.szs|cups/tracks/Ctrp_SpookyPier.szs|
 Palm Tree Cup|cups/tracks/Ctrp_GBAWendysRaceway.szs|cups/tracks/Ctrp_NoshiIsland.szs|cups/tracks/Ctrp_WiiDryDryRuins.szs|cups/tracks/Ctrp_CTCanyon.szs
 Podoboo Cup|cups/tracks/Ctrp_MeltingMagmaMelee.szs|cups/tracks/Ctrp_MushroomIsland.szs|cups/tracks/Ctrp_MoonlightLoop.szs|cups/tracks/Ctrp_SNESBowserCastle2.szs
 Raddish Cup|cups/tracks/Ctrp_DesertRuins.szs|cups/tracks/Ctrp_PixelPeak.szs|cups/tracks/Ctrp_UnderpassHighway.szs|cups/tracks/Ctrp_DelfinoIsle.szs
-Ring Cup|cups/tracks/Ctrp_CrystalValley.szs|cups/tracks/Ctrp_GK2BowserCastle.szs|cups/tracks/Ctrp_WiiToadsFactory.szs|cups/tracks/Ctrp_UK7GBARainbowRoad.szs
+Ring Cup|cups/tracks/Ctrp_CrystalValley.szs|cups/tracks/Ctrp_GK2BowserCastle.szs|cups/tracks/Ctrp_WiiToadsFactory.szs|cups/music/Ctrp_WiiToadsFactory_N.bcstm|cups/music/Ctrp_WiiToadsFactory_F.bcstm|cups/music/Ctrp_WiiToadsFactory_alarm.pcm|cups/tracks/Ctrp_UK7GBARainbowRoad.szs
 Spiky Cup|cups/tracks/Ctrp_SNESChocoIsland1.szs|cups/tracks/Ctrp_MariosIsland.szs|cups/tracks/Ctrp_PapercraftedPlains.szs|cups/tracks/Ctrp_MoonviewMountain.szs
 Stache Cup|cups/tracks/Ctrp_GCNDKMountain.szs|cups/tracks/Ctrp_WiiMarioCircuit.szs|cups/tracks/Ctrp_GCNWaluigiStadium.szs|cups/tracks/Ctrp_RezwayII.szs
 P-Switch Cup|cups/tracks/Ctrp_AstronomicalRoad.szs|cups/tracks/Ctrp_NightmareTower.szs|cups/tracks/Ctrp_YumisOddRacewayChirari.szs|cups/tracks/Ctrp_SunkenCityRun.szs

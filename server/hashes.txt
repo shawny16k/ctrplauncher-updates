@@ -1,6 +1,6 @@
-# version 60
-d5631ab180097f6b32ba2ac0cd1acc813db778ab160e1141d2afdd96e5638e0c  plugin/ctrp.3gx
-9bc982193d20467f933fd04653b9d0f56e6040fc1515e024056abe92d5004e37  cups/list.txt
+# version 61
+f33a0300c772a9fb0298677513ed95490ed6fec0a5aca481acb2c13e321d324e  plugin/ctrp.3gx
+73d34204d9857733cc960826fb89baa190fa04f8abb74b2feb29cb96d9123e95  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
 0ace374e9950e56e0f3dd0ea1d4ae7ccc2a3d1518799151e5f8feb08e1141961  cups/tracks/Ctrp_ASDFCourse.szs
@@ -216,7 +216,7 @@ f3dabca635031d7d3484506a94e394945e2327bc7164708fed86c16b85fc1c5c  cups/tracks/Ct
 6fb6e1a31de38251163272bbc98c3ad2b091b2bbfa1a3a2dd2da553d2ed7c223  cups/tracks/Ctrp_WiiMooMooMeadows.szs
 7014cb2cf74729c656c00ec19c4cc99f96dcabb34600e046827ae59c8b581dac  cups/tracks/Ctrp_WiiMoonviewHighway.szs
 204d876d2b7166c9ad0ff44b37ef16e240e71a3cf594ef93b74978e14ae2f49a  cups/tracks/Ctrp_WiiRainbowRoad.szs
-a81c39435e5c10115b24e24b032baebe6bc8892a351363e0585a1236c6dd217b  cups/tracks/Ctrp_WiiToadsFactory.szs
+a57494a9766cebe4bf5e11bb1e9b4504b364ba2181f4d2831080f0ad31c0c22f  cups/tracks/Ctrp_WiiToadsFactory.szs
 8ee5ee189d098899dc5606a04d4c0a019ec9f31a5b04f110893552e20a1a0830  cups/tracks/Ctrp_WiiUBoneDryDunes.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/Ctrp_WiiUExcitebikeArena.szs
 016307ebe4fe1b8bb229598f9de2490acfd3006773c119b73ee319791552e7aa  cups/tracks/Ctrp_WiiUMarioKartStadium.szs
@@ -237,8 +237,11 @@ ca9a5f34285349fcc8a9ae9a43560489afb88b57318250c2819661238d79ef77  cups/tracks/Ct
 b4d16119992757faafefea16e1560c435a80e34e996c1d7f43ba757ecfad667d  cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/Ctrp_TropicalCloudway.szs
 d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ctrp_GCNWaluigiStadium.szs
-#size 1432220 plugin/ctrp.3gx
-#size 14961 cups/list.txt
+89441fdd41139026d1d55346f1a60b912c1c530d486a953650d33034a8e5f8f6  cups/music/Ctrp_WiiToadsFactory_N.bcstm
+f4e19336d023de7f9187a8c9154731f1c1b42a6a00cf37b22916c4c3b426b876  cups/music/Ctrp_WiiToadsFactory_F.bcstm
+54be6d21c76c685f7b40cadb1d29029ede26b2a3d62ee293afb75b9e29f9e7c3  cups/music/Ctrp_WiiToadsFactory_alarm.pcm
+#size 1449603 plugin/ctrp.3gx
+#size 15105 cups/list.txt
 #size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
 #size 968880 cups/tracks/Ctrp_ASDFCity.szs
 #size 567096 cups/tracks/Ctrp_ASDFCourse.szs online
@@ -454,7 +457,7 @@ d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ct
 #size 1643504 cups/tracks/Ctrp_WiiMooMooMeadows.szs
 #size 2009552 cups/tracks/Ctrp_WiiMoonviewHighway.szs online
 #size 1333856 cups/tracks/Ctrp_WiiRainbowRoad.szs online
-#size 2447804 cups/tracks/Ctrp_WiiToadsFactory.szs
+#size 2398115 cups/tracks/Ctrp_WiiToadsFactory.szs
 #size 1750840 cups/tracks/Ctrp_WiiUBoneDryDunes.szs
 #size 1875300 cups/tracks/Ctrp_WiiUExcitebikeArena.szs online
 #size 1614668 cups/tracks/Ctrp_WiiUMarioKartStadium.szs
@@ -475,4 +478,7 @@ d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ct
 #size 2070692 cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs
 #size 1780842 cups/tracks/Ctrp_TropicalCloudway.szs online
 #size 1668732 cups/tracks/Ctrp_GCNWaluigiStadium.szs
+#size 3076736 cups/music/Ctrp_WiiToadsFactory_N.bcstm
+#size 2479264 cups/music/Ctrp_WiiToadsFactory_F.bcstm
+#size 20980 cups/music/Ctrp_WiiToadsFactory_alarm.pcm
 #size 4092864 launcher/ctrplauncher.cia
