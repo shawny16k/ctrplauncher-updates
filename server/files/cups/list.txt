@@ -49,7 +49,7 @@ Medallion Cup|cups/tracks/Ctrp_RamRanch.szs:1535188|cups/tracks/Ctrp_RisitasElec
 Balloon Cup|cups/tracks/Ctrp_GBARacingCourse1.szs:596739|cups/tracks/Ctrp_MayhemHive.szs:1255861|cups/tracks/Ctrp_BigHole.szs:1028393|cups/tracks/Ctrp_DSBetaTestCircle.szs:380544
 Horn Cup|cups/tracks/Ctrp_SNESMarioCircuit1.szs:814552|cups/tracks/Ctrp_WiiUBoneDryDunes.szs:1750840|cups/tracks/Ctrp_GBACheeseLand.szs:1697716|cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs:1095928
 Statue Leaf Cup|cups/tracks/Ctrp_N64YoshiValley.szs:1129332|cups/tracks/Ctrp_WiiUSweetSweetCanyon.szs:2086424|cups/tracks/Ctrp_TestDivide.szs:438652|cups/tracks/Ctrp_TourNinjaHideaway.szs:1960872
-Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs:1179484|cups/tracks/Ctrp_SRMetalCity.szs:1209964|cups/tracks/Ctrp_WiiMoonviewHighway.szs:2009552|cups/tracks/Ctrp_LowTierGodsDomain.szs:1077980
+Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs:1179484|cups/tracks/Ctrp_SRMetalCity.szs:1209964|cups/music/Ctrp_SRMetalCity_N.bcstm:3601024|cups/music/Ctrp_SRMetalCity_F.bcstm:3235712|cups/tracks/Ctrp_WiiMoonviewHighway.szs:2009552|cups/tracks/Ctrp_LowTierGodsDomain.szs:1077980
 Bone Cup|cups/tracks/Ctrp_Sw2DSDesertHills.szs:1504412|cups/tracks/Ctrp_SubspaceFactory.szs:831176|cups/tracks/Ctrp_TestWiFiTest1.szs:1020056|cups/tracks/Ctrp_GBACheepCheepIsland.szs:1742752
 Gold Shell Cup|cups/tracks/Ctrp_DSBetaDonkeyCourse.szs:1445244|cups/tracks/Ctrp_ThwompCastle.szs:747101|cups/tracks/Ctrp_TourGBASnowLand.szs:1530104|cups/tracks/Ctrp_MooMooMoonbase.szs:1433992
 Talking Flower Cup|cups/tracks/Ctrp_N64ToadsTurnpike.szs:1482604|cups/tracks/Ctrp_GBABowserCastle2.szs:1421756|cups/tracks/Ctrp_SnowHill.szs:1253144|cups/tracks/Ctrp_SweetsLand.szs:2285444

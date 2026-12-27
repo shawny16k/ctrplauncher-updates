@@ -226,6 +226,8 @@ cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs
 cups/tracks/Ctrp_YumisOddRaceway.szs
 cups/tracks/Ctrp_YumisOddRacewayChirari.szs
 cups/music/Ctrp_MarianneDesert_F.bcstm
+cups/music/Ctrp_SRMetalCity_N.bcstm
+cups/music/Ctrp_SRMetalCity_F.bcstm
 cups/music/Ctrp_MarianneDesert_N.bcstm
 cups/music/Ctrp_WiiUExcitebikeArena_N.bcstm
 cups/music/Ctrp_WiiUExcitebikeArena_F.bcstm
