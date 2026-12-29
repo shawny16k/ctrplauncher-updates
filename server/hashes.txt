@@ -1,5 +1,5 @@
-# version 69
-f17433b919a84191462df4d7448770a556df2509825aa3717d49c70d320af162  plugin/ctrp.3gx
+# version 70
+87c6436dc318348cd5564bc82bfbc962bf8ec62b34c6c60df4e3f1f0e6d2f0fb  plugin/ctrp.3gx
 e6bfde0d1b690dae2aee50e36941d5b539b370b67af87902d6fc50876be16f84  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
@@ -244,7 +244,7 @@ f4e19336d023de7f9187a8c9154731f1c1b42a6a00cf37b22916c4c3b426b876  cups/music/Ctr
 54be6d21c76c685f7b40cadb1d29029ede26b2a3d62ee293afb75b9e29f9e7c3  cups/music/Ctrp_WiiToadsFactory_alarm.pcm
 9ee1939f6b87f4ea753b71714357b9058539c59b9a99b4b1df29d39b964dcb16  cups/music/Ctrp_TropicalCloudway_N.bcstm
 f53353add6009b6a7cba4cf75bfaf09ae0ee742540d4349b6da14c12a85c2dc7  cups/music/Ctrp_TropicalCloudway_F.bcstm
-#size 1699057 plugin/ctrp.3gx
+#size 1699903 plugin/ctrp.3gx
 #size 15389 cups/list.txt
 #size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
 #size 968880 cups/tracks/Ctrp_ASDFCity.szs
