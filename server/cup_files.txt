@@ -56,4 +56,4 @@ Talking Flower Cup|cups/tracks/Ctrp_N64ToadsTurnpike.szs|cups/tracks/Ctrp_GBABow
 Dice Cup|cups/tracks/Ctrp_GBARibbonRoad.szs|cups/tracks/Ctrp_SRMetalCity.szs|cups/music/Ctrp_SRMetalCity_N.bcstm|cups/music/Ctrp_SRMetalCity_F.bcstm|cups/tracks/Ctrp_WiiMoonviewHighway.szs|cups/tracks/Ctrp_LowTierGodsDomain.szs
 Red Coin Cup|cups/tracks/Ctrp_Sw2FarawayOasis.szs|cups/tracks/Ctrp_SunsetCity.szs|cups/tracks/Ctrp_DaisyShipyard.szs|cups/tracks/Ctrp_TheDemiseOfAtlantis.szs
 Glove Cup|cups/tracks/Ctrp_Sw2MarioCircuit.szs|cups/tracks/Ctrp_PlacidPond.szs|cups/tracks/Ctrp_SweetSweetFortress.szs|cups/tracks/Ctrp_RallyRoad.szs
-Thunder Cloud Cup|cups/tracks/Ctrp_BowserJrsCastle.szs|cups/tracks/Ctrp_PeachsCastle.szs|cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs|cups/tracks/Ctrp_TropicalCloudway.szs
+Thunder Cloud Cup|cups/tracks/Ctrp_BowserJrsCastle.szs|cups/tracks/Ctrp_PeachsCastle.szs|cups/tracks/Ctrp_Sw2MarioBrosCircuit.szs|cups/tracks/Ctrp_TropicalCloudway.szs|cups/music/Ctrp_TropicalCloudway_N.bcstm|cups/music/Ctrp_TropicalCloudway_F.bcstm
