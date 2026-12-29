@@ -19,7 +19,7 @@ Clam Cup|cups/tracks/Ctrp_SajasStadium.szs|cups/tracks/Ctrp_WiiDaisyCircuit.szs|
 Diamond Cup|cups/tracks/Ctrp_SpeedwayCircuit.szs|cups/tracks/Ctrp_Sw2DandelionDepths.szs|cups/tracks/Ctrp_SpaceRoad.szs|cups/tracks/Ctrp_UK7CrystalValley.szs
 Flag Cup|cups/tracks/Ctrp_N64RoyalRaceway.szs|cups/tracks/Ctrp_TutorialTrack.szs|cups/tracks/Ctrp_HazardousPitCircuit.szs|cups/tracks/Ctrp_MinecraftKart.szs
 Fort Cup|cups/tracks/Ctrp_CastleGrounds.szs|cups/tracks/Ctrp_AcidTerrene.szs|cups/tracks/Ctrp_GK6ParatroopaCastle.szs|cups/tracks/Ctrp_CrystalDungeon.szs
-Fruit Cup|cups/tracks/Ctrp_DSFigure8Circuit.szs|cups/tracks/Ctrp_RocksideSpeedway.szs|cups/tracks/Ctrp_FullCourseCourse.szs|cups/tracks/Ctrp_CherryGrove.szs
+Fruit Cup|cups/tracks/Ctrp_DSFigure8Circuit.szs|cups/tracks/Ctrp_RocksideSpeedway.szs|cups/tracks/Ctrp_FullCourseCourse.szs|cups/tracks/Ctrp_CherryGrove.szs|cups/music/Ctrp_DSFigure8Circuit_N.bcstm|cups/music/Ctrp_DSFigure8Circuit_F.bcstm
 Heart Cup|cups/tracks/Ctrp_OkirakuCircuit.szs|cups/tracks/Ctrp_SeasideRoad.szs|cups/tracks/Ctrp_YumisOddRaceway.szs|cups/tracks/Ctrp_SNESDonutPlains1.szs
 Key Cup|cups/tracks/Ctrp_SlotCircuit.szs|cups/tracks/Ctrp_RMXGhostValley1.szs|cups/tracks/Ctrp_Route8.szs|cups/tracks/Ctrp_TheSkeld.szs
 Lantern Cup|cups/tracks/Ctrp_MearestHighway.szs|cups/tracks/Ctrp_SpookyPier.szs|cups/tracks/Ctrp_WiiUSunshineAirport.szs|cups/tracks/Ctrp_NightHarbour.szs

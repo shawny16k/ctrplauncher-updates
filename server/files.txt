@@ -243,3 +243,5 @@ cups/music/Ctrp_WiiToadsFactory_F.bcstm
 cups/music/Ctrp_WiiToadsFactory_alarm.pcm
 cups/music/Ctrp_TropicalCloudway_N.bcstm
 cups/music/Ctrp_TropicalCloudway_F.bcstm
+cups/music/Ctrp_DSFigure8Circuit_N.bcstm
+cups/music/Ctrp_DSFigure8Circuit_F.bcstm

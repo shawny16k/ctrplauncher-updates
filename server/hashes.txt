@@ -1,6 +1,6 @@
-# version 70
-87c6436dc318348cd5564bc82bfbc962bf8ec62b34c6c60df4e3f1f0e6d2f0fb  plugin/ctrp.3gx
-e6bfde0d1b690dae2aee50e36941d5b539b370b67af87902d6fc50876be16f84  cups/list.txt
+# version 71
+23bc1f6cce33ea0a4bbc6e547b031ad6e89b683c5e7336829c853b074d0c4c4f  plugin/ctrp.3gx
+15884c30d1c80168c829a1a5c81c241c022b0054b145912a446e1cdde1fc532e  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
 0ace374e9950e56e0f3dd0ea1d4ae7ccc2a3d1518799151e5f8feb08e1141961  cups/tracks/Ctrp_ASDFCourse.szs
@@ -226,10 +226,10 @@ a6e726dcf83c40cf99992cc96116b118f6163f75e5b00309eb70f2c3d3790457  cups/tracks/Ct
 f81ce2e0efbc0367c01488e31ebd187b2819b5cea89dc6864240af5bfaa56e8b  cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs
 6181e49c4511af5893bd4a3186bb61ca187c6cca5aed9e83eda79a344e7b3fa9  cups/tracks/Ctrp_YumisOddRaceway.szs
 89cb2cba8b2f1ee098cb31b210cb448ad19807a5c4cf3ca5b15e79187fe2a538  cups/tracks/Ctrp_YumisOddRacewayChirari.szs
-58f1b96a1e80f7ee671be76af235433282ba255be3ac73847484f158a77cffae  cups/music/Ctrp_MarianneDesert_F.bcstm
+bea71b9a22655dda892074f748320745052edc982687476608a151c1afadb7f6  cups/music/Ctrp_MarianneDesert_F.bcstm
 3850913d8bb0474f599292d36fe3c67603c255b8f6fb3961c5295ea2c707e3ac  cups/music/Ctrp_SRMetalCity_N.bcstm
 4cf02d032e29ddf6eb717c3d37b9b148c2c491968700d88859ef50e9a17dfbe0  cups/music/Ctrp_SRMetalCity_F.bcstm
-f4c7a290d60ee6297f77e9697c54f79fcfc5b4d95dfe138e31a9e748e9de0ab5  cups/music/Ctrp_MarianneDesert_N.bcstm
+3238f84f7aea0cf201d68e9ceb86633c2041290aa9fd32a7c7a4472f4ff8be14  cups/music/Ctrp_MarianneDesert_N.bcstm
 938aed415c63a00940484eb0970c62d65dd6f673bdc03c04a3d50f11026bbaa2  cups/music/Ctrp_WiiUExcitebikeArena_N.bcstm
 093fe4f4bcdfa8c596266dc822678ef29f4977d0bd39017d56e9ba3c4f135c81  cups/music/Ctrp_WiiUExcitebikeArena_F.bcstm
 55c430dc9cfb9b1ef40c155c2a834b6bc4ab049a1652bb5462897cffabac62b2  cups/tracks/Ctrp_RallyRoad.szs
@@ -242,10 +242,12 @@ d15a651e672495fb09218050be46a1604f0e5b6cc34dfeec04ab83c6810254da  cups/tracks/Ct
 89441fdd41139026d1d55346f1a60b912c1c530d486a953650d33034a8e5f8f6  cups/music/Ctrp_WiiToadsFactory_N.bcstm
 f4e19336d023de7f9187a8c9154731f1c1b42a6a00cf37b22916c4c3b426b876  cups/music/Ctrp_WiiToadsFactory_F.bcstm
 54be6d21c76c685f7b40cadb1d29029ede26b2a3d62ee293afb75b9e29f9e7c3  cups/music/Ctrp_WiiToadsFactory_alarm.pcm
-9ee1939f6b87f4ea753b71714357b9058539c59b9a99b4b1df29d39b964dcb16  cups/music/Ctrp_TropicalCloudway_N.bcstm
-f53353add6009b6a7cba4cf75bfaf09ae0ee742540d4349b6da14c12a85c2dc7  cups/music/Ctrp_TropicalCloudway_F.bcstm
+e7f808e607231fbbf7c0dfae39154fb751e75016e51a1c9a01e6a20fae86566b  cups/music/Ctrp_TropicalCloudway_N.bcstm
+5a1cb3ee907b3ce6526dcef538a61d729ca4f40b07a5456513088e2370c86c93  cups/music/Ctrp_TropicalCloudway_F.bcstm
+bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/Ctrp_DSFigure8Circuit_N.bcstm
+2114e8fd224c866c7a59a8124b92da17dd91774fb4b404b8d4b913ffae0b13da  cups/music/Ctrp_DSFigure8Circuit_F.bcstm
 #size 1699903 plugin/ctrp.3gx
-#size 15389 cups/list.txt
+#size 15584 cups/list.txt
 #size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
 #size 968880 cups/tracks/Ctrp_ASDFCity.szs
 #size 567096 cups/tracks/Ctrp_ASDFCourse.szs online
@@ -471,10 +473,10 @@ f53353add6009b6a7cba4cf75bfaf09ae0ee742540d4349b6da14c12a85c2dc7  cups/music/Ctr
 #size 1095928 cups/tracks/Ctrp_WinterLyceeProHenriBecquerel.szs
 #size 859728 cups/tracks/Ctrp_YumisOddRaceway.szs
 #size 2230604 cups/tracks/Ctrp_YumisOddRacewayChirari.szs
-#size 6217024 cups/music/Ctrp_MarianneDesert_F.bcstm
+#size 4511360 cups/music/Ctrp_MarianneDesert_F.bcstm
 #size 3601024 cups/music/Ctrp_SRMetalCity_N.bcstm
 #size 3235712 cups/music/Ctrp_SRMetalCity_F.bcstm
-#size 11473152 cups/music/Ctrp_MarianneDesert_N.bcstm
+#size 5708352 cups/music/Ctrp_MarianneDesert_N.bcstm
 #size 2095104 cups/music/Ctrp_WiiUExcitebikeArena_N.bcstm online
 #size 1702080 cups/music/Ctrp_WiiUExcitebikeArena_F.bcstm online
 #size 1151961 cups/tracks/Ctrp_RallyRoad.szs
@@ -487,6 +489,8 @@ f53353add6009b6a7cba4cf75bfaf09ae0ee742540d4349b6da14c12a85c2dc7  cups/music/Ctr
 #size 3076736 cups/music/Ctrp_WiiToadsFactory_N.bcstm
 #size 2479264 cups/music/Ctrp_WiiToadsFactory_F.bcstm
 #size 20980 cups/music/Ctrp_WiiToadsFactory_alarm.pcm
-#size 6060000 cups/music/Ctrp_TropicalCloudway_N.bcstm online
-#size 4657792 cups/music/Ctrp_TropicalCloudway_F.bcstm online
+#size 4393408 cups/music/Ctrp_TropicalCloudway_N.bcstm online
+#size 3379648 cups/music/Ctrp_TropicalCloudway_F.bcstm online
+#size 2749344 cups/music/Ctrp_DSFigure8Circuit_N.bcstm online
+#size 3088512 cups/music/Ctrp_DSFigure8Circuit_F.bcstm online
 #size 4092864 launcher/ctrplauncher.cia
