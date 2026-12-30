@@ -1,5 +1,6 @@
-# version 71
-23bc1f6cce33ea0a4bbc6e547b031ad6e89b683c5e7336829c853b074d0c4c4f  plugin/ctrp.3gx
+# version 72
+#luma 13.5 a50bf165 0d563fcb82f066474ba7839b2be314829dde20d473290065210c255f7dda7ed9
+0008596ab218f6df459f93656715cfe97d28d10f931527b330462b8991cef4b6  plugin/ctrp.3gx
 15884c30d1c80168c829a1a5c81c241c022b0054b145912a446e1cdde1fc532e  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
@@ -493,4 +494,4 @@ bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/Ctr
 #size 3379648 cups/music/Ctrp_TropicalCloudway_F.bcstm online
 #size 2749344 cups/music/Ctrp_DSFigure8Circuit_N.bcstm online
 #size 3088512 cups/music/Ctrp_DSFigure8Circuit_F.bcstm online
-#size 4092864 launcher/ctrplauncher.cia
+#size 4096960 launcher/ctrplauncher.cia
