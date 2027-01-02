@@ -1,6 +1,6 @@
-# version 73
+# version 74
 #luma 13.5 a50bf165 0d563fcb82f066474ba7839b2be314829dde20d473290065210c255f7dda7ed9
-2c85152e6dc928624e77b405e7c06325a2726f7fc498f871334878d0b610b268  plugin/ctrp.3gx
+a695ae27d4b2e5677096e05a5a60a55991c7a065eaa6664501a09bb6f7995d99  plugin/ctrp.3gx
 15884c30d1c80168c829a1a5c81c241c022b0054b145912a446e1cdde1fc532e  cups/list.txt
 fc5aae354fa78f73265715426df961c827683edcf115d87b004f388861b5fe33  cups/tracks/Ctrp_3LayerCircuit.szs
 47e1a2c03d5509ec1a3beb0038712d259f96f6a2eca1765702a1fca06a19f7ec  cups/tracks/Ctrp_ASDFCity.szs
@@ -247,7 +247,7 @@ e7f808e607231fbbf7c0dfae39154fb751e75016e51a1c9a01e6a20fae86566b  cups/music/Ctr
 5a1cb3ee907b3ce6526dcef538a61d729ca4f40b07a5456513088e2370c86c93  cups/music/Ctrp_TropicalCloudway_F.bcstm
 bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/Ctrp_DSFigure8Circuit_N.bcstm
 2114e8fd224c866c7a59a8124b92da17dd91774fb4b404b8d4b913ffae0b13da  cups/music/Ctrp_DSFigure8Circuit_F.bcstm
-#size 1909717 plugin/ctrp.3gx
+#size 1910345 plugin/ctrp.3gx
 #size 15584 cups/list.txt
 #size 1672820 cups/tracks/Ctrp_3LayerCircuit.szs online
 #size 968880 cups/tracks/Ctrp_ASDFCity.szs
